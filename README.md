@@ -55,7 +55,7 @@ Quand une case reçoit son premier document, supprime son paragraphe `<p class="
 ## Page Tablette (applications Android)
 
 `tablette/index.html` liste les applis à installer sur les tablettes. Pour en ajouter une, colle ce bloc
-dans le `<div class="apps">` (le lien et l'adresse de l'icône viennent de la page Play Store de l'appli) :
+dans le `<div class="apps">` de la bonne catégorie (`Électronique`, `Réseau`…) ; le lien et l'adresse de l'icône viennent de la page Play Store de l'appli :
 
 ```html
 <a class="app" href="https://play.google.com/store/apps/details?id=nom.du.paquet" target="_blank" rel="noopener">
@@ -64,13 +64,15 @@ dans le `<div class="apps">` (le lien et l'adresse de l'icône viennent de la pa
     <strong>Nom de l'appli</strong>
     <small>Éditeur</small>
     <span class="app-desc">Une ou deux phrases pour dire à quoi elle sert.</span>
-    <span class="app-tags"><span>Électronique</span><span>Sans pub</span></span>
+    <span class="app-tags"><span>Simulation</span><span>Sans pub</span></span>
+    <span class="app-note">La version gratuite suffit : pas besoin d'acheter la version Pro.</span>
   </span>
   <span class="app-action">Installer</span>
 </a>
 ```
 
-La lettre avant `<img` (ici `N`) s'affiche si l'icône ne charge pas. Les étiquettes (`app-tags`) sont facultatives.
+La lettre avant `<img` (ici `N`) s'affiche si l'icône ne charge pas. Les étiquettes (`app-tags`) et la remarque en vert (`app-note`) sont facultatives.
+Pour une nouvelle catégorie, copie un titre `<h2 class="block-title">` suivi d'un `<div class="apps">`.
 
 ## Code couleur des classes
 
