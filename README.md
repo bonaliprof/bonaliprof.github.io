@@ -1,6 +1,6 @@
 # Site de M. Bonali — mode d'emploi
 
-Deux espaces : **Bac Pro CIEL** (`bacpro/`, `2mtne/`, `premiere/`, `terminale/`, `projet/`, `stages/`, `administratif/`)
+Deux espaces : **Bac Pro CIEL** (`bacpro/`, `2mtne/`, `premiere/`, `terminale/`, `projet/`, `tablette/`, `stages/`, `administratif/`)
 et **École d'ingénieurs** (`ingenieur/`, rubriques : `cours`, `td`, `tp`, `projets`, `examens`, `logiciels`).
 
 ## Ajouter un document dans une page de classe
@@ -51,6 +51,26 @@ La ligne de description (`<span>…</span>` après le titre) est facultative.
 Range les fichiers dans `projet/documents/1ciel/` ou `projet/documents/tciel/`, puis colle un bloc
 `<a class="doc">` (modèles plus haut) dans le `<div class="docs">` de la bonne case.
 Quand une case reçoit son premier document, supprime son paragraphe `<p class="project-empty">`.
+
+## Page Tablette (applications Android)
+
+`tablette/index.html` liste les applis à installer sur les tablettes. Pour en ajouter une, colle ce bloc
+dans le `<div class="apps">` (le lien et l'adresse de l'icône viennent de la page Play Store de l'appli) :
+
+```html
+<a class="app" href="https://play.google.com/store/apps/details?id=nom.du.paquet" target="_blank" rel="noopener">
+  <span class="app-icon" aria-hidden="true">N<img src="ADRESSE_DE_L_ICONE" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()" /></span>
+  <span class="app-text">
+    <strong>Nom de l'appli</strong>
+    <small>Éditeur</small>
+    <span class="app-desc">Une ou deux phrases pour dire à quoi elle sert.</span>
+    <span class="app-tags"><span>Électronique</span><span>Sans pub</span></span>
+  </span>
+  <span class="app-action">Installer</span>
+</a>
+```
+
+La lettre avant `<img` (ici `N`) s'affiche si l'icône ne charge pas. Les étiquettes (`app-tags`) sont facultatives.
 
 ## Code couleur des classes
 
