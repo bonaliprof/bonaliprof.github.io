@@ -376,21 +376,32 @@ main {
 .jumps .count { color: var(--muted); font-weight: 400; margin-left: 4px; }
 
 /* ---------- Rayons de documents ---------- */
+/* Pages de classe : une rubrique par bande, sur toute la largeur.
+   Les documents s'y rangent en colonnes (3 sur ordinateur, 1 sur téléphone)
+   puis passent à la ligne : la page grandit sans se déséquilibrer. */
 .shelves {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 28px 28px;
-  align-items: start;
+  gap: 36px;
 }
-.shelves.single { grid-template-columns: 1fr; max-width: 760px; }
-@media (max-width: 860px) { .shelves { grid-template-columns: 1fr; } }
 
 .shelf { scroll-margin-top: 110px; }
 .shelf h2 { font-size: 1.3rem; }
 .shelf .shelf-note { color: var(--muted); margin: 4px 0 12px; font-size: .97rem; }
 .shelf.is-wide { grid-column: 1 / -1; }
+/* Titre de rubrique suivi d'un trait : on voit où commence chaque rubrique */
+.shelves .shelf h2 { display: flex; align-items: center; gap: 14px; }
+.shelves .shelf h2::after { content: ""; flex: 1; height: 1px; background: var(--line); }
 
 .docs { display: grid; gap: 8px; }
+.shelves .docs {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 1fr));
+  gap: 10px;
+}
+/* En colonnes, la carte entière est cliquable : le bouton « Ouvrir » laisse
+   sa place au titre, qui tient ainsi sur une ou deux lignes */
+.shelves .doc { grid-template-columns: auto 1fr; }
+.shelves .doc-action { display: none; }
+.shelves .doc:hover strong { color: var(--blue); }
 
 /* Un document */
 .doc {
@@ -423,6 +434,7 @@ main {
 .doc-type.zip { background: #6b4fa8; }
 .doc-type.web { background: #1d5bbf; }
 .doc-type.app { background: #1f7a52; }
+.doc-type.word { background: #1d5bbf; }
 .doc-text strong { display: block; font-size: 1rem; }
 .doc-text span { display: block; color: var(--muted); font-size: .9rem; line-height: 1.4; }
 .doc-action {
@@ -438,6 +450,50 @@ main {
   .doc { grid-template-columns: auto 1fr; }
   .doc-action { display: none; }
 }
+
+/* Plusieurs fichiers d'un même travail (sujet, corrigé, document réponse…)
+   réunis dans une seule carte */
+.doc-group {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 14px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-s);
+}
+.group-head strong { display: block; font-size: 1rem; }
+.group-head span { display: block; color: var(--muted); font-size: .9rem; line-height: 1.4; }
+.group-files { display: flex; flex-wrap: wrap; gap: 6px; }
+.file {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 12px 4px 4px;
+  border-radius: 8px;
+  border: 1px solid var(--line);
+  background: var(--bg);
+  color: var(--ink);
+  text-decoration: none;
+  font-weight: 700;
+  font-size: .9rem;
+  line-height: 1.3;
+}
+.file .doc-type {
+  width: auto;
+  height: 24px;
+  padding: 0 6px;
+  border-radius: 5px;
+  font-size: .62rem;
+}
+.file:hover { border-color: var(--blue); color: var(--blue); }
+/* Les corrigés en vert, pour les repérer d'un coup d'œil */
+.file.corrige {
+  background: var(--surface-2);
+  background: color-mix(in srgb, var(--green) 12%, var(--surface));
+  border-color: color-mix(in srgb, var(--green) 45%, var(--line));
+}
+.file.corrige::after { content: "✓"; color: var(--green); margin-left: -2px; }
 
 /* Rubriques encore vides : regroupées en une seule ligne par le script */
 .empty-summary {

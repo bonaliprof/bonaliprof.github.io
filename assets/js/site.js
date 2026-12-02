@@ -22,9 +22,11 @@
     var jumps = document.querySelector('.jumps');
     var emptyBox = document.querySelector('.empty-summary');
     var emptyNames = [];
+    // Une carte = un document seul, ou un groupe (sujet + corrigé…)
+    var ITEMS = '.docs > .doc, .docs > .doc-group';
 
     shelves.forEach(function (shelf) {
-      var n = shelf.querySelectorAll('.doc').length;
+      var n = shelf.querySelectorAll(ITEMS).length;
       var name = shelf.querySelector('h2').textContent.trim();
       if (n === 0) {
         shelf.hidden = true;
@@ -67,7 +69,7 @@
         var total = 0;
         filled.forEach(function (shelf) {
           var visible = 0;
-          shelf.querySelectorAll('.doc').forEach(function (doc) {
+          shelf.querySelectorAll(ITEMS).forEach(function (doc) {
             var match = !q || normalize(doc.textContent).indexOf(q) !== -1 ||
               normalize(shelf.querySelector('h2').textContent).indexOf(q) !== -1;
             doc.hidden = !match;

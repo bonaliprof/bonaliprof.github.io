@@ -6,11 +6,32 @@ et **École d'ingénieurs** (`ingenieur/`, rubriques : `cours`, `td`, `tp`, `pro
 ## Ajouter un document dans une page de classe
 
 Dans `2mtne/index.html`, `premiere/index.html`, `terminale/index.html` ou `ingenieur/index.html`, repère la rubrique
-(`id="cours"`, `id="tp"`, `id="exercices"`, `id="methodes"`, `id="evaluations"`, `id="logiciels"`)
+(`id="cours"`, `id="tp"`, `id="exercices"`, `id="methodes"`, `id="revision"`, `id="evaluations"`, `id="logiciels"`)
 et colle un bloc dans son `<div class="docs">`.
 
 Les rubriques vides sont masquées automatiquement, et le menu de saut + le compteur
 se mettent à jour tout seuls. La recherche de la page trouve aussi les nouveaux documents.
+Chaque rubrique prend toute la largeur et ses cartes se rangent en 3 colonnes (1 sur téléphone).
+
+**Règle de lisibilité :** un travail qui a plusieurs fichiers (sujet + corrigé, sujets A/B,
+document réponse, livret + corrigé de TP…) = **une seule carte groupée** (modèle plus bas),
+pas une carte par fichier. Dans « Évaluations et corrections », mets la plus récente en premier.
+
+### Carte groupée (plusieurs fichiers d'un même travail)
+
+```html
+<div class="doc-group">
+  <div class="group-head"><strong>Titre du travail</strong><span>Une phrase : durée, contenu…</span></div>
+  <div class="group-files">
+    <a class="file" href="documents/evaluations/Evaluation_xxx.pdf" target="_blank" rel="noopener"><span class="doc-type pdf">PDF</span>Sujet</a>
+    <a class="file corrige" href="documents/evaluations/Corrige_xxx.pdf" target="_blank" rel="noopener"><span class="doc-type pdf">PDF</span>Corrigé</a>
+    <a class="file" href="documents/evaluations/xxx.docx" target="_blank" rel="noopener"><span class="doc-type word">WORD</span>Document réponse sur ordinateur</a>
+  </div>
+</div>
+```
+
+Ajoute la classe `corrige` aux liens vers un corrigé : ils s'affichent en vert avec une coche.
+Garde les libellés courts (« Sujet A », « Corrigé A », « Livret élève »…) : le titre de la carte dit déjà de quoi il s'agit.
 
 ### PDF (s'ouvre dans un nouvel onglet)
 
@@ -42,7 +63,7 @@ se mettent à jour tout seuls. La recherche de la page trouve aussi les nouveaux
 </a>
 ```
 
-Types d'icône disponibles : `pdf` (rouge), `zip` (violet), `web` (bleu), `app` (vert, logiciels).
+Types d'icône disponibles : `pdf` (rouge), `zip` (violet), `web` (bleu), `word` (bleu, fichiers Word), `app` (vert, logiciels).
 La ligne de description (`<span>…</span>` après le titre) est facultative.
 
 ## Page Projet (1CIEL / TCIEL)
