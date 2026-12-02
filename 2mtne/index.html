@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" />
-  <link rel="stylesheet" href="../assets/css/style.css?v=20261202" />
+  <link rel="stylesheet" href="../assets/css/style.css?v=20261202b" />
 </head>
 <body>
 <header class="site-header">
@@ -75,11 +75,13 @@
       <h2>TP</h2>
       <p class="shelf-note">Les sujets de travaux pratiques à faire en classe.</p>
       <div class="docs">
-      <a class="doc" href="tp_crumb.pdf" target="_blank" rel="noopener">
-        <span class="doc-type pdf">PDF</span>
-        <span class="doc-text"><strong>TP CRUMB</strong><span>Découvrir l’électronique avec le simulateur CRUMB.</span></span>
-        <span class="doc-action">Ouvrir</span>
-      </a>
+      <div class="doc-group">
+        <div class="group-head"><strong>TP CRUMB</strong><span>Découvrir l’électronique avec le simulateur CRUMB.</span></div>
+        <div class="group-files">
+          <a class="file" href="tp_crumb.pdf" target="_blank" rel="noopener"><span class="doc-type pdf">PDF</span>Sujet</a>
+          <a class="file corrige" href="documents/correction/crumb_corriger.pdf" target="_blank" rel="noopener"><span class="doc-type pdf">PDF</span>Corrigé</a>
+        </div>
+      </div>
       <a class="doc" href="documents/tp/Livret_TP_Explorer_PicoW.pdf" target="_blank" rel="noopener">
         <span class="doc-type pdf">PDF</span>
         <span class="doc-text"><strong>Livret TP — Mallette Explorer Pico W</strong><span>TP 0 à TP 3 : la platine, les LED, les boutons, un capteur.</span></span>
@@ -131,11 +133,6 @@
       <h2>Évaluations et corrections</h2>
       <p class="shelf-note">Sujets d’évaluation et corrigés, une fois publiés.</p>
       <div class="docs">
-      <a class="doc" href="documents/correction/crumb_corriger.pdf" target="_blank" rel="noopener">
-        <span class="doc-type pdf">PDF</span>
-        <span class="doc-text"><strong>Correction du TP CRUMB</strong></span>
-        <span class="doc-action">Ouvrir</span>
-      </a>
       </div>
     </section>
 
@@ -165,6 +162,6 @@
     <span>Un lien ne marche pas ? Merci de me prévenir.</span>
   </div>
 </footer>
-<script src="../assets/js/site.js?v=20261202"></script>
+<script src="../assets/js/site.js?v=20261202b"></script>
 </body>
 </html>
