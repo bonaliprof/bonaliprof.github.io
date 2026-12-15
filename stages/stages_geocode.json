@@ -1,13 +1,5 @@
 [
   {
-    "nom": "SELFI SAS",
-    "categorie": "informatique",
-    "adresse_complete": "17 AVENUE CÉLESTIN BARTHÉLÉMY 13710 FUVEAU",
-    "lat": 43.453617,
-    "lng": 5.559833,
-    "lieu_stage_2025_2026": false
-  },
-  {
     "nom": "INEO PACA",
     "categorie": "electricite / electrotechnique",
     "adresse_complete": "255 rue Georges Claude, pôle d'activité Aix en Pce 13797 AIX-EN-PROVENCE CEDEX3",
@@ -56,14 +48,6 @@
     "lieu_stage_2025_2026": false
   },
   {
-    "nom": "ENGIE INEO",
-    "categorie": "electricite / electrotechnique",
-    "adresse_complete": "75 route du guigonnet 13270 FOS-SUR-MER",
-    "lat": 43.449626,
-    "lng": 4.93472,
-    "lieu_stage_2025_2026": false
-  },
-  {
     "nom": "GERARD VALENTE ELECTRICITE",
     "categorie": "electricite / electrotechnique",
     "adresse_complete": "1 CLOS ARAGON CHEMIN ESTREC 13120 GARDANNE",
@@ -77,14 +61,6 @@
     "adresse_complete": "2 Rue Odette Jasse 13015 MARSEILLE",
     "lat": 43.342957,
     "lng": 5.370218,
-    "lieu_stage_2025_2026": false
-  },
-  {
-    "nom": "S.S.B. TELECOM",
-    "categorie": "telecom / fibre",
-    "adresse_complete": "275 RUE LAGREMEUSE 13100 AIX EN PROVENCE",
-    "lat": 43.483556,
-    "lng": 5.345335,
     "lieu_stage_2025_2026": false
   },
   {
@@ -168,14 +144,6 @@
     "lieu_stage_2025_2026": false
   },
   {
-    "nom": "SNCF Sérvice informatique",
-    "categorie": "informatique",
-    "adresse_complete": "Marseille, SNCF 574, 37 Rue guibal 13003 Marseille 3e Arrondissement",
-    "lat": 43.308576,
-    "lng": 5.388855,
-    "lieu_stage_2025_2026": true
-  },
-  {
     "nom": "SPIE Industrie & Tertiaire – division Industrie",
     "categorie": "electricite / electrotechnique",
     "adresse_complete": "510 rue René Descarte 13594 AIX-EN-PROVENCE CEDEX3",
@@ -240,14 +208,6 @@
     "lieu_stage_2025_2026": false
   },
   {
-    "nom": "BLEU ELECTRIQUE/ CCEI",
-    "categorie": "electricite / electrotechnique",
-    "adresse_complete": "21 RUE HENRI ET ANTOINE MAURRAS, ZAC SAUMATY-SEON 13016 MARSEILLE",
-    "lat": 43.354643,
-    "lng": 5.327499,
-    "lieu_stage_2025_2026": false
-  },
-  {
     "nom": "INEO PROVENCE & COTE AZUR SNC",
     "categorie": "electricite / electrotechnique",
     "adresse_complete": "Centre travaux Fos sur mer, 75 route de guigonnet 13270 FOS-SUR-MER",
@@ -285,14 +245,6 @@
     "adresse_complete": "525 avenue du pic de Bretagne, CS 12023 13420 GEMENOS",
     "lat": 43.282036,
     "lng": 5.614795,
-    "lieu_stage_2025_2026": false
-  },
-  {
-    "nom": "SASU Valente Electricité générale",
-    "categorie": "electricite / electrotechnique",
-    "adresse_complete": "1 clos Aragon Chemin Estrec 13120 GARDANNE",
-    "lat": 43.451365,
-    "lng": 5.479646,
     "lieu_stage_2025_2026": false
   },
   {
@@ -341,22 +293,6 @@
     "adresse_complete": "245 Chemin du chateau 13119 SAINT-SAVOURNIN",
     "lat": 43.409929,
     "lng": 5.530245,
-    "lieu_stage_2025_2026": false
-  },
-  {
-    "nom": "ORANGE Marseille",
-    "categorie": "telecom / fibre",
-    "adresse_complete": "93 rue Félix Pyat 13001 MARSEILLE",
-    "lat": 43.31605,
-    "lng": 5.374292,
-    "lieu_stage_2025_2026": false
-  },
-  {
-    "nom": "DSI FRANCE TRAVAIL",
-    "categorie": "informatique",
-    "adresse_complete": "180 rue René Descartes, Le Millenium A 13080 AIX-EN-PROVENCE",
-    "lat": 43.494906,
-    "lng": 5.344753,
     "lieu_stage_2025_2026": false
   },
   {
@@ -486,14 +422,6 @@
     "lat": 43.547599,
     "lng": 5.360473,
     "lieu_stage_2025_2026": false
-  },
-  {
-    "nom": "SASU TEAMOPTIQUE",
-    "categorie": "telecom / fibre",
-    "adresse_complete": "18 Chemin de mimet 13015 Marseille 15e Arrondissement",
-    "lat": 43.371121,
-    "lng": 5.356655,
-    "lieu_stage_2025_2026": true
   },
   {
     "nom": "ERT TECHNOLOGIES",
@@ -672,14 +600,6 @@
     "lieu_stage_2025_2026": false
   },
   {
-    "nom": "SARL ALIERS",
-    "categorie": "electricite / electrotechnique",
-    "adresse_complete": "146 rue de l'Olivier 13005 MARSEILLE",
-    "lat": 43.29482,
-    "lng": 5.39392,
-    "lieu_stage_2025_2026": false
-  },
-  {
     "nom": "SYNELEC SAS",
     "categorie": "electricite / electrotechnique",
     "adresse_complete": "285 Avenue de Plan de Campagne 13170 LES PENNES MIRABEAU",
@@ -712,14 +632,6 @@
     "lieu_stage_2025_2026": false
   },
   {
-    "nom": "PAT Elec",
-    "categorie": "electricite / electrotechnique",
-    "adresse_complete": "7 ZAC de la burlière 13530 TRETS",
-    "lat": 43.453096,
-    "lng": 5.677271,
-    "lieu_stage_2025_2026": false
-  },
-  {
     "nom": "Cabinet Louis Reynaud",
     "categorie": "electricite / electrotechnique",
     "adresse_complete": "2 Rue fougasse 13600 LA CIOTAT",
@@ -728,15 +640,7 @@
     "lieu_stage_2025_2026": false
   },
   {
-    "nom": "Micro VEMA",
-    "categorie": "electricite / electrotechnique",
-    "adresse_complete": "24 Avenue Jean JAURES 13530 TRETS",
-    "lat": 43.44792,
-    "lng": 5.686811,
-    "lieu_stage_2025_2026": true
-  },
-  {
-    "nom": "SASU TEAMOOPTIQUE",
+    "nom": "SASU TEAMOPTIQUE",
     "categorie": "electricite / electrotechnique",
     "adresse_complete": "18 chemin de mimet 13015 Marseille 15e Arrondissement",
     "lat": 43.371121,
@@ -798,14 +702,6 @@
     "lat": 43.463156,
     "lng": 5.480702,
     "lieu_stage_2025_2026": true
-  },
-  {
-    "nom": "SAS SYNELEC",
-    "categorie": "electricite / electrotechnique",
-    "adresse_complete": "285 AVENUE DU PLAN DE CAMPAGNE 13170 LES PENNES MIRABEAU",
-    "lat": 43.41145,
-    "lng": 5.331167,
-    "lieu_stage_2025_2026": false
   },
   {
     "nom": "SARL J.D LEC",
@@ -904,14 +800,6 @@
     "lieu_stage_2025_2026": false
   },
   {
-    "nom": "SG Electricité",
-    "categorie": "electricite / electrotechnique",
-    "adresse_complete": "28 Résidence victor savine 13120 GARDANNE",
-    "lat": 43.440541,
-    "lng": 5.462738,
-    "lieu_stage_2025_2026": false
-  },
-  {
     "nom": "SARL MATELEC SUD-EST",
     "categorie": "electricite / electrotechnique",
     "adresse_complete": "1095 chemin du Pont Rout 13090 AIX EN PROVENCE",
@@ -950,14 +838,6 @@
     "lat": 43.689995,
     "lng": 5.723089,
     "lieu_stage_2025_2026": false
-  },
-  {
-    "nom": "ELECTRICITE INDUSTRIELLE JP FAUCHE",
-    "categorie": "electricite / electrotechnique",
-    "adresse_complete": "5 Allée de la Rouguière, ZAE les feuillantines 13011 MARSEILLE",
-    "lat": 43.297181,
-    "lng": 5.456884,
-    "lieu_stage_2025_2026": true
   },
   {
     "nom": "SME",
@@ -1048,14 +928,6 @@
     "lieu_stage_2025_2026": true
   },
   {
-    "nom": "ASSISTELEC",
-    "categorie": "electricite / electrotechnique",
-    "adresse_complete": "42 BOULEVARD DE LA PADOUANE Z. A. ARTIZANORD LOT NO 212 13015 marseille",
-    "lat": 43.353322,
-    "lng": 5.368921,
-    "lieu_stage_2025_2026": true
-  },
-  {
     "nom": "KOOK",
     "categorie": "electricite / electrotechnique",
     "adresse_complete": "1330 rue jean rené guillibert gauthier de la lauzière 13290 AIX EN PROVENCE",
@@ -1070,14 +942,6 @@
     "lat": 43.307695,
     "lng": 5.39234,
     "lieu_stage_2025_2026": false
-  },
-  {
-    "nom": "E.P.S",
-    "categorie": "electronique / robotique",
-    "adresse_complete": "1959 Chemin de la muscatelle 13790 Châteauneuf-le-Rouge",
-    "lat": 43.482861,
-    "lng": 5.547838,
-    "lieu_stage_2025_2026": true
   },
   {
     "nom": "NEOS TECHNOLOGIE",
@@ -1109,14 +973,6 @@
     "adresse_complete": "D46A, 570 Mazargues 13120 GARDANNE",
     "lat": 43.465008,
     "lng": 5.469717,
-    "lieu_stage_2025_2026": false
-  },
-  {
-    "nom": "SERCA INFORMATIQUE",
-    "categorie": "informatique",
-    "adresse_complete": "380 Av Jean Perrin Pôle d'activités Les Milles 13290 LES MILLES",
-    "lat": 43.487561,
-    "lng": 5.371805,
     "lieu_stage_2025_2026": false
   },
   {
@@ -1152,14 +1008,6 @@
     "lieu_stage_2025_2026": false
   },
   {
-    "nom": "WESSEM ROUIS",
-    "categorie": "telecom / fibre",
-    "adresse_complete": "142 chemin de la bonde 13120 GARDANNE",
-    "lat": 43.448859,
-    "lng": 5.470307,
-    "lieu_stage_2025_2026": false
-  },
-  {
     "nom": "TSI Telecom",
     "categorie": "telecom / fibre",
     "adresse_complete": "467 chemin du littoral 13016 MARSEILLE",
@@ -1181,22 +1029,6 @@
     "adresse_complete": "115 passage de la Noria 13120 GARDANNE",
     "lat": 43.445693,
     "lng": 5.483777,
-    "lieu_stage_2025_2026": false
-  },
-  {
-    "nom": "auto entrepreneur Porteneuve Anthony",
-    "categorie": "telecom / fibre",
-    "adresse_complete": "115 passage de la Nora 13120 GARDANNE",
-    "lat": 43.445693,
-    "lng": 5.483777,
-    "lieu_stage_2025_2026": false
-  },
-  {
-    "nom": "T.S.I TELECOM",
-    "categorie": "telecom / fibre",
-    "adresse_complete": "4667 CHEMIN DU LITTORAL 13016 MARSEILLE",
-    "lat": 43.355031,
-    "lng": 5.329777,
     "lieu_stage_2025_2026": false
   },
   {
@@ -1344,14 +1176,6 @@
     "lieu_stage_2025_2026": false
   },
   {
-    "nom": "SAS DFI INFORMATIQUE",
-    "categorie": "informatique",
-    "adresse_complete": "21 AVENUE DE LA DOULIA 13112 LA DESTROUSSE",
-    "lat": 43.377481,
-    "lng": 5.595334,
-    "lieu_stage_2025_2026": true
-  },
-  {
     "nom": "AXYN ROBOTIQUE",
     "categorie": "informatique",
     "adresse_complete": "1480 Avenue d'Arménie 13120 GARDANNE",
@@ -1384,7 +1208,7 @@
     "lieu_stage_2025_2026": false
   },
   {
-    "nom": "POLE EMPLOI DSI",
+    "nom": "DSI FRANCE TRAVAIL",
     "categorie": "informatique",
     "adresse_complete": "180 RUE RENE DESCARTES, BP 447 13592 AIX-EN-PROVENCE CEDEX3",
     "lat": 43.494906,
@@ -1520,14 +1344,6 @@
     "lieu_stage_2025_2026": true
   },
   {
-    "nom": "CYBERMANIA BUREAUTIQUE - SYNKSO",
-    "categorie": "telecom / fibre",
-    "adresse_complete": "54 Rue sainte victoire 13006 MARSEILLE",
-    "lat": 43.285808,
-    "lng": 5.380295,
-    "lieu_stage_2025_2026": false
-  },
-  {
     "nom": "SARL LABBE",
     "categorie": "electricite / electrotechnique",
     "adresse_complete": "6695 ALLEE DU COUCHANT, ZAC GRAND ANGLES 30133 LES ANGLES",
@@ -1569,14 +1385,6 @@
   },
   {
     "nom": "CGE Distribution",
-    "categorie": "electricite / electrotechnique",
-    "adresse_complete": "90 rue Frédéric Joliot, ZI les milles 13290 AIX EN PROVENCE",
-    "lat": 43.488866,
-    "lng": 5.37837,
-    "lieu_stage_2025_2026": false
-  },
-  {
-    "nom": "CGE DISTRIBUTION",
     "categorie": "electricite / electrotechnique",
     "adresse_complete": "90 rue Frédéric Joliot, ZI les milles 13290 AIX EN PROVENCE",
     "lat": 43.488866,
@@ -1632,28 +1440,12 @@
     "lieu_stage_2025_2026": false
   },
   {
-    "nom": "societé reseaux telecom",
-    "categorie": "telecom / fibre",
-    "adresse_complete": "142 chemin de la bonde 13120 GARDANNE",
-    "lat": 43.448859,
-    "lng": 5.470307,
-    "lieu_stage_2025_2026": false
-  },
-  {
     "nom": "Asap Network",
     "categorie": "telecom / fibre",
     "adresse_complete": "157 avenue Gaston Imbert 13790 ROUSSET",
     "lat": 43.467829,
     "lng": 5.615495,
     "lieu_stage_2025_2026": true
-  },
-  {
-    "nom": "Centre Hospitalier de la Timone",
-    "categorie": "informatique",
-    "adresse_complete": "265 rue saint pierre 13005 Marseille 5e Arrondissement",
-    "lat": 43.292161,
-    "lng": 5.402256,
-    "lieu_stage_2025_2026": false
   },
   {
     "nom": "PMS PROVENCE",
@@ -1712,14 +1504,6 @@
     "lieu_stage_2025_2026": false
   },
   {
-    "nom": "SERVICE INFORMATIQUE LA TIMONE",
-    "categorie": "informatique",
-    "adresse_complete": "Centre hospitalier de la Timone, 265 rue saint pierre 13005 MARSEILLE",
-    "lat": 43.292161,
-    "lng": 5.402256,
-    "lieu_stage_2025_2026": false
-  },
-  {
     "nom": "CGI",
     "categorie": "informatique",
     "adresse_complete": "Immeuble le quartz, 125 Avenue de Galilée 13100 AIX EN PROVENCE",
@@ -1744,35 +1528,11 @@
     "lieu_stage_2025_2026": false
   },
   {
-    "nom": "SNEF vitrolles",
-    "categorie": "electricite / electrotechnique",
-    "adresse_complete": "ZI l'Anjoly - 69 bd de l'Europe 13127 VITROLLES",
-    "lat": 43.423261,
-    "lng": 5.255807,
-    "lieu_stage_2025_2026": false
-  },
-  {
-    "nom": "Groupe SNEF systèmes urbain",
-    "categorie": "electricite / electrotechnique",
-    "adresse_complete": "69 Boulevard de l'Europe 13127 VITROLLES",
-    "lat": 43.423261,
-    "lng": 5.255807,
-    "lieu_stage_2025_2026": false
-  },
-  {
     "nom": "SNEF",
     "categorie": "electricite / electrotechnique",
     "adresse_complete": "69 bd de l'Europe 13127 VITROLLES",
     "lat": 43.423261,
     "lng": 5.255807,
-    "lieu_stage_2025_2026": false
-  },
-  {
-    "nom": "SIXTEL SARL",
-    "categorie": "telecom / fibre",
-    "adresse_complete": "19 RUE DES DAPHNEE 13120 BIVER",
-    "lat": 43.434346,
-    "lng": 5.463863,
     "lieu_stage_2025_2026": false
   },
   {
@@ -1824,14 +1584,6 @@
     "lieu_stage_2025_2026": false
   },
   {
-    "nom": "SIXTEL",
-    "categorie": "telecom / fibre",
-    "adresse_complete": "19 RUE DES DAPHNES 13120 GARDANNE",
-    "lat": 43.43676,
-    "lng": 5.464841,
-    "lieu_stage_2025_2026": false
-  },
-  {
     "nom": "Predictiv Pro SAS",
     "categorie": "telecom / fibre",
     "adresse_complete": "3 rue Paul Brutus 13015 MARSEILLE",
@@ -1846,14 +1598,6 @@
     "lat": 48.871596,
     "lng": 2.320383,
     "lieu_stage_2025_2026": true
-  },
-  {
-    "nom": "SS SERVICE L'ATELIER DU MOBILE",
-    "categorie": "telecom / fibre",
-    "adresse_complete": "1 chemin des Fabres 13105 MIMET",
-    "lat": 43.429442,
-    "lng": 5.471925,
-    "lieu_stage_2025_2026": false
   },
   {
     "nom": "Sarl GO GSM",
@@ -1957,15 +1701,6 @@
     "coordonnees_reutilisees": true
   },
   {
-    "nom": "CRoF club robotique Fourcade",
-    "categorie": "electronique / robotique",
-    "adresse_complete": "avenue du groupe Manouchian 13120 GARDANNE",
-    "lat": 43.455,
-    "lng": 5.479944,
-    "lieu_stage_2025_2026": true,
-    "coordonnees_reutilisees": true
-  },
-  {
     "nom": "RECRUT-INFO",
     "categorie": "informatique",
     "adresse_complete": "26 RUE KRUGER 13120 GARDANNE",
@@ -2020,15 +1755,6 @@
     "coordonnees_reutilisees": true
   },
   {
-    "nom": "SASU TEAMOPTIQUE SASU TEAOPTIQUE",
-    "categorie": "autre",
-    "adresse_complete": "18 Chemin de mimet 13015 MARSEILLE 15E ARRONDISSEMENT",
-    "lat": 43.371121,
-    "lng": 5.356655,
-    "lieu_stage_2025_2026": true,
-    "coordonnees_reutilisees": true
-  },
-  {
     "nom": "MAIRIE DE FUVEAU",
     "categorie": "informatique",
     "adresse_complete": "24 BOULEVARD LOUBET 13710 FUVEAU",
@@ -2047,7 +1773,7 @@
     "coordonnees_reutilisees": true
   },
   {
-    "nom": "SNCF Sérvice informatique Marseille SNCF 574",
+    "nom": "SNCF Service informatique",
     "categorie": "informatique",
     "adresse_complete": "37 Rue guibal 13003 MARSEILLE 3E ARRONDISSEMENT",
     "lat": 43.308576,
@@ -2083,7 +1809,7 @@
     "coordonnees_reutilisees": true
   },
   {
-    "nom": "ASSISTELEC ASSISTELEC",
+    "nom": "ASSISTELEC",
     "categorie": "electricite / electrotechnique",
     "adresse_complete": "42 BOULEVARD DE LA PADOUANE Z.A. ARTIZANORD LOT NO 212 13015 MARSEILLE",
     "lat": 43.353322,
@@ -2238,14 +1964,6 @@
     "lieu_stage_2025_2026": true
   },
   {
-    "nom": "CCAS LES LIGOURES",
-    "categorie": "autre",
-    "adresse_complete": "place Romée de Villeuneuve 13100 AIX-EN-PROVENCE CEDEX",
-    "lat": 43.523486,
-    "lng": 5.433302,
-    "lieu_stage_2025_2026": true
-  },
-  {
     "nom": "CENTRE COMMUNAL D'ACTION SOCIALE LE LIGOURES",
     "categorie": "autre",
     "adresse_complete": "PLACE ROMEE DE VILLENEUVE 13100 AIX-EN-PROVENCE",
@@ -2390,14 +2108,6 @@
     "lieu_stage_2025_2026": true
   },
   {
-    "nom": "MAIRIE DE SEPTEME LES VALLONS MAIRIE DE SEPTEME LES VALLONS",
-    "categorie": "informatique",
-    "adresse_complete": "PLACE PIERRE TRAMONI 13240 SEPTÈMES-LES-VALLONS",
-    "lat": 43.399173,
-    "lng": 5.366184,
-    "lieu_stage_2025_2026": true
-  },
-  {
     "nom": "MAIRIE DE SEPTEMES LES VALLONS",
     "categorie": "informatique",
     "adresse_complete": "Place Didier Tramoni 13240 SEPTEMES LES VALLONS",
@@ -2515,14 +2225,6 @@
     "adresse_complete": "350 Rue Denis Papin 13594 AIX-EN-PROVENCE",
     "lat": 43.496696,
     "lng": 5.344345,
-    "lieu_stage_2025_2026": true
-  },
-  {
-    "nom": "CHIAP",
-    "categorie": "informatique",
-    "adresse_complete": "Avenue des Tamaris cedex 01 13616 AIX EN PROVENCE",
-    "lat": 43.536097,
-    "lng": 5.440666,
     "lieu_stage_2025_2026": true
   },
   {
