@@ -1384,14 +1384,6 @@
     "lieu_stage_2025_2026": false
   },
   {
-    "nom": "SARL TechNew",
-    "categorie": "informatique",
-    "adresse_complete": "7 avenue des fuchias 13120 GARDANNE",
-    "lat": 43.433511,
-    "lng": 5.466973,
-    "lieu_stage_2025_2026": true
-  },
-  {
     "nom": "POLE EMPLOI DSI",
     "categorie": "informatique",
     "adresse_complete": "180 RUE RENE DESCARTES, BP 447 13592 AIX-EN-PROVENCE CEDEX3",
@@ -1525,14 +1517,6 @@
     "adresse_complete": "8 Rue Catherine de la Rochefoucauld 75009 Paris 9e Arrondissement",
     "lat": 48.877492,
     "lng": 2.334355,
-    "lieu_stage_2025_2026": true
-  },
-  {
-    "nom": "TECHNEW",
-    "categorie": "informatique",
-    "adresse_complete": "7 avenue des Fuschias, BIVER 13120 GARDANNE",
-    "lat": 43.434745,
-    "lng": 5.462154,
     "lieu_stage_2025_2026": true
   },
   {
