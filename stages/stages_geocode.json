@@ -3,8 +3,8 @@
     "nom": "INEO PACA",
     "categorie": "electricite",
     "adresse_complete": "255 rue Georges Claude, pôle d'activité Aix en Pce 13797 AIX-EN-PROVENCE CEDEX3",
-    "lat": 43.29275,
-    "lng": 5.22573,
+    "lat": 43.490407,
+    "lng": 5.38314,
     "lieu_stage_2025_2026": false
   },
   {
@@ -90,9 +90,9 @@
   {
     "nom": "AXIANS",
     "categorie": "informatique",
-    "adresse_complete": "148 traverse de Lamartine 13001 MARSEILLE",
-    "lat": 43.301697,
-    "lng": 5.378691,
+    "adresse_complete": "148 traverse de la Martine 13011 MARSEILLE",
+    "lat": 43.299976,
+    "lng": 5.475301,
     "lieu_stage_2025_2026": false
   },
   {
@@ -203,8 +203,8 @@
     "nom": "BLEU ELECTRIQUE/ CCEI",
     "categorie": "electricite",
     "adresse_complete": "21 RUE HENRI ET ANTOINE MAURRAS, ZAC SAUMATY-SEON 13016 MARSEILLE",
-    "lat": 43.354643,
-    "lng": 5.327499,
+    "lat": 43.35571,
+    "lng": 5.339293,
     "lieu_stage_2025_2026": false
   },
   {
@@ -347,8 +347,8 @@
     "nom": "ENEDIS AIX",
     "categorie": "electricite",
     "adresse_complete": "445 RUE ANDRE AMPERE 13080 AIX-EN-PROVENCE",
-    "lat": 43.481425,
-    "lng": 5.418875,
+    "lat": 43.487326,
+    "lng": 5.378449,
     "lieu_stage_2025_2026": false
   },
   {
@@ -507,8 +507,8 @@
     "nom": "MARKETING Création SAS",
     "categorie": "informatique",
     "adresse_complete": "29 allée de st jean, ZAC de la Barque, ARTEPARC de Fuveau, Bat C 13710 FUVEAU",
-    "lat": 43.445738,
-    "lng": 5.541584,
+    "lat": 43.478306,
+    "lng": 5.5434594,
     "lieu_stage_2025_2026": false
   },
   {
@@ -539,8 +539,8 @@
     "nom": "BACTECH",
     "categorie": "cybersecurite",
     "adresse_complete": "255 av Galilée 13290 Aix en Provence 13290 AIX EN PROVENCE",
-    "lat": 43.504703,
-    "lng": 5.387207,
+    "lat": 43.488702,
+    "lng": 5.341255,
     "lieu_stage_2025_2026": false
   },
   {
@@ -627,8 +627,8 @@
     "nom": "Naouy Andy",
     "categorie": "electricite",
     "adresse_complete": "7 Chemin de la pleine 13120 GARDANNE",
-    "lat": 43.2654,
-    "lng": 5.27296,
+    "lat": 43.450382,
+    "lng": 5.457047,
     "lieu_stage_2025_2026": false
   },
   {
@@ -650,9 +650,9 @@
   {
     "nom": "SNEF",
     "categorie": "electricite",
-    "adresse_complete": "87 AVENUE AYGALADES 13005 MARSEILLE",
-    "lat": 43.287924,
-    "lng": 5.393026,
+    "adresse_complete": "87 avenue Ibrahim Ali (ex-avenue des Aygalades) 13015 MARSEILLE",
+    "lat": 43.3381693,
+    "lng": 5.3667236,
     "lieu_stage_2025_2026": false
   },
   {
@@ -867,8 +867,8 @@
     "nom": "SAS POURRIERE",
     "categorie": "electricite",
     "adresse_complete": "869 Ave des 5 ponts, ZA rote d'Aix 83470 SAINT-MAXIMIN-LA-SAINTE-BAUME",
-    "lat": 43.456947,
-    "lng": 5.839471,
+    "lat": 43.456539,
+    "lng": 5.840381,
     "lieu_stage_2025_2026": false
   },
   {
@@ -1171,8 +1171,8 @@
     "nom": "KAELI CONCEPT",
     "categorie": "informatique",
     "adresse_complete": "63 rue des Métiers, ZAC de la Haute Bédoule 13240 Septèmes-les-Vallons",
-    "lat": 43.404757,
-    "lng": 5.355656,
+    "lat": 43.403225,
+    "lng": 5.355442,
     "lieu_stage_2025_2026": false
   },
   {
@@ -1315,8 +1315,8 @@
     "nom": "E.B.S : Equip Bureau Service",
     "categorie": "informatique",
     "adresse_complete": "3 allée des maraichers, Technopole de Chateau Gombert 13013 MARSEILLE",
-    "lat": 43.34267,
-    "lng": 5.423008,
+    "lat": 43.339551,
+    "lng": 5.433875,
     "lieu_stage_2025_2026": true
   },
   {
@@ -1448,14 +1448,6 @@
     "lieu_stage_2025_2026": false
   },
   {
-    "nom": "DDSIS 13",
-    "categorie": "informatique",
-    "adresse_complete": "1, AVENUE BOISBAUDRAN, ZI DE LA DELORME, CEDEX 15 13326 MARSEILLE",
-    "lat": 43.20229,
-    "lng": 5.2216,
-    "lieu_stage_2025_2026": false
-  },
-  {
     "nom": "SDIS13 MARSEILLE 15ème",
     "categorie": "informatique",
     "adresse_complete": "1 AVENUE BOISBAUDRAN 13015 Marseille 15e Arrondissement",
@@ -1531,8 +1523,8 @@
     "nom": "PHONE SERVICE",
     "categorie": "informatique",
     "adresse_complete": "6 T ARCADES DES ABBAYES 13127 VITROLLES",
-    "lat": 43.427254,
-    "lng": 5.292703,
+    "lat": 43.4483813,
+    "lng": 5.2483517,
     "lieu_stage_2025_2026": false
   },
   {
@@ -1652,19 +1644,17 @@
     "nom": "GROUPE & SOLUTIONS",
     "categorie": "informatique",
     "adresse_complete": "117 Rue d'Italie 13006 MARSEILLE 6E ARRONDISSEMENT",
-    "lat": 43.292256,
-    "lng": 5.380085,
-    "lieu_stage_2025_2026": true,
-    "coordonnees_reutilisees": true
+    "lat": 43.286487,
+    "lng": 5.384619,
+    "lieu_stage_2025_2026": true
   },
   {
     "nom": "SOCERAM",
     "categorie": "autre",
     "adresse_complete": "27 Avenue des Goums 13400 AUBAGNE",
-    "lat": 43.316826,
-    "lng": 5.582721,
-    "lieu_stage_2025_2026": true,
-    "coordonnees_reutilisees": true
+    "lat": 43.292088,
+    "lng": 5.561921,
+    "lieu_stage_2025_2026": true
   },
   {
     "nom": "NEOWAVE",
@@ -1679,46 +1669,41 @@
     "nom": "IMAGE 2 MARQUE",
     "categorie": "autre",
     "adresse_complete": "37 Rue saint sebastien 13006 MARSEILLE 6E ARRONDISSEMENT",
-    "lat": 43.287311,
-    "lng": 5.374328,
-    "lieu_stage_2025_2026": true,
-    "coordonnees_reutilisees": true
+    "lat": 43.283916,
+    "lng": 5.383493,
+    "lieu_stage_2025_2026": true
   },
   {
     "nom": "RECRUT-INFO",
     "categorie": "informatique",
     "adresse_complete": "26 RUE KRUGER 13120 GARDANNE",
-    "lat": 43.455411,
-    "lng": 5.475219,
-    "lieu_stage_2025_2026": true,
-    "coordonnees_reutilisees": true
+    "lat": 43.455353,
+    "lng": 5.468616,
+    "lieu_stage_2025_2026": true
   },
   {
     "nom": "VIVRE MOBILE DUAL COM",
     "categorie": "informatique",
     "adresse_complete": "162 AVENUE DE st ANTOINE 13015 MARSEILLE 15E ARRONDISSEMENT",
-    "lat": 43.322075,
-    "lng": 5.367608,
-    "lieu_stage_2025_2026": true,
-    "coordonnees_reutilisees": true
+    "lat": 43.371857,
+    "lng": 5.356163,
+    "lieu_stage_2025_2026": true
   },
   {
     "nom": "CONCEPT ECO CVC RES ARLEQUIN BAT. A2",
     "categorie": "electricite",
     "adresse_complete": "9 rue hoche 13120 GARDANNE",
-    "lat": 43.455411,
-    "lng": 5.475219,
-    "lieu_stage_2025_2026": true,
-    "coordonnees_reutilisees": true
+    "lat": 43.456555,
+    "lng": 5.466182,
+    "lieu_stage_2025_2026": true
   },
   {
     "nom": "La PASSERELLE",
     "categorie": "autre",
     "adresse_complete": "7 avenue des Anémones 13120 GARDANNE",
-    "lat": 43.463984,
-    "lng": 5.484778,
-    "lieu_stage_2025_2026": true,
-    "coordonnees_reutilisees": true
+    "lat": 43.441662,
+    "lng": 5.464052,
+    "lieu_stage_2025_2026": true
   },
   {
     "nom": "NES 13",
@@ -1733,10 +1718,9 @@
     "nom": "ESPACE ENVIRONNEMENT",
     "categorie": "autre",
     "adresse_complete": "721 ROUTE BLANCHE 13120 GARDANNE",
-    "lat": 43.449308,
-    "lng": 5.47279,
-    "lieu_stage_2025_2026": true,
-    "coordonnees_reutilisees": true
+    "lat": 43.444989,
+    "lng": 5.473242,
+    "lieu_stage_2025_2026": true
   },
   {
     "nom": "MAIRIE DE FUVEAU",
@@ -1805,17 +1789,16 @@
     "nom": "SprayingSystems Autojet France SprayingSystems Autojet France",
     "categorie": "electricite",
     "adresse_complete": "45 av des chausséens 13120 GARDANNE",
-    "lat": 43.449862,
-    "lng": 5.454888,
-    "lieu_stage_2025_2026": true,
-    "coordonnees_reutilisees": true
+    "lat": 43.445985,
+    "lng": 5.452317,
+    "lieu_stage_2025_2026": true
   },
   {
     "nom": "GERAL",
     "categorie": "electricite",
     "adresse_complete": "rue edouard branly ZI La Pélissière 01300 BELLEY",
-    "lat": 43.353553,
-    "lng": 3.220149,
+    "lat": 45.745532,
+    "lng": 5.677418,
     "lieu_stage_2025_2026": true
   },
   {
@@ -1830,8 +1813,8 @@
     "nom": "Solvo",
     "categorie": "autre",
     "adresse_complete": "3 rue saint-antoine 06160 ANTIBES",
-    "lat": 43.552728,
-    "lng": 7.128914,
+    "lat": 43.580401,
+    "lng": 7.123173,
     "lieu_stage_2025_2026": true
   },
   {
@@ -1910,8 +1893,8 @@
     "nom": "CHIAP Hopital Du Pays d'Aix",
     "categorie": "informatique",
     "adresse_complete": "Avenue des Tamaris 13080 AIX-EN-PROVENCE",
-    "lat": 43.512081,
-    "lng": 5.464691,
+    "lat": 43.536097,
+    "lng": 5.440666,
     "lieu_stage_2025_2026": true
   },
   {
@@ -1926,8 +1909,8 @@
     "nom": "QUALITY INSURANCE SERVICES France",
     "categorie": "informatique",
     "adresse_complete": "350 Avenue JRGG de la Lauzière 13080 AIX-EN-PROVENCE",
-    "lat": 43.487917,
-    "lng": 5.42084,
+    "lat": 43.485335,
+    "lng": 5.362018,
     "lieu_stage_2025_2026": true
   },
   {
@@ -1966,8 +1949,8 @@
     "nom": "SIMA MECA",
     "categorie": "electricite",
     "adresse_complete": "AVENUE DE LA PLAINE ZI 13106 ROUSSET CEDEX",
-    "lat": 48.666648,
-    "lng": 2.402579,
+    "lat": 43.472828,
+    "lng": 5.608069,
     "lieu_stage_2025_2026": true
   },
   {
@@ -2006,8 +1989,8 @@
     "nom": "entente pour la foret méditerranéenne",
     "categorie": "informatique",
     "adresse_complete": "domaine de valabre RD7 13120 GARDANNE",
-    "lat": 43.448766,
-    "lng": 5.471531,
+    "lat": 43.4723579,
+    "lng": 5.4527853,
     "lieu_stage_2025_2026": true
   },
   {
@@ -2110,8 +2093,8 @@
     "nom": "ADF business Partner 12 voie d'angleterre",
     "categorie": "informatique",
     "adresse_complete": "13370 VITROLLES",
-    "lat": 43.443844,
-    "lng": 5.258646,
+    "lat": 43.425638,
+    "lng": 5.26271,
     "lieu_stage_2025_2026": true
   },
   {
@@ -2190,8 +2173,8 @@
     "nom": "MAIRIE DE ROUSSET",
     "categorie": "informatique",
     "adresse_complete": "Place paul borde 13790 ROUSSET",
-    "lat": 43.48521,
-    "lng": 5.63588,
+    "lat": 43.480697,
+    "lng": 5.622616,
     "lieu_stage_2025_2026": true
   },
   {
