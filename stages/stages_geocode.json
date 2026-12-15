@@ -1,7 +1,7 @@
 [
   {
     "nom": "INEO PACA",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "255 rue Georges Claude, pôle d'activité Aix en Pce 13797 AIX-EN-PROVENCE CEDEX3",
     "lat": 43.29275,
     "lng": 5.22573,
@@ -9,7 +9,7 @@
   },
   {
     "nom": "ENEDIS",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "269 avenue Roger SALENGRO 13015 Marseille 15e Arrondissement",
     "lat": 43.322075,
     "lng": 5.367608,
@@ -17,7 +17,7 @@
   },
   {
     "nom": "Orange unité intervention Prov.Rhô.Med.",
-    "categorie": "telecom / fibre",
+    "categorie": "informatique",
     "adresse_complete": "93 rue Félix PYAT 13003 MARSEILLE",
     "lat": 43.31605,
     "lng": 5.374292,
@@ -25,7 +25,7 @@
   },
   {
     "nom": "SNEF",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "217 avenue Francis PERRIN 13790 ROUSSET",
     "lat": 43.465956,
     "lng": 5.608154,
@@ -33,7 +33,7 @@
   },
   {
     "nom": "Automatisme Thermique Electrique",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "55 Avenue Marius Joly 13530 TRETS",
     "lat": 43.445428,
     "lng": 5.689244,
@@ -41,7 +41,7 @@
   },
   {
     "nom": "Enedis",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "30 rue Nogarette 13013 MARSEILLE",
     "lat": 43.331574,
     "lng": 5.409261,
@@ -49,7 +49,7 @@
   },
   {
     "nom": "GERARD VALENTE ELECTRICITE",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "1 CLOS ARAGON CHEMIN ESTREC 13120 GARDANNE",
     "lat": 43.451365,
     "lng": 5.479646,
@@ -73,7 +73,7 @@
   },
   {
     "nom": "STMICRO electronics",
-    "categorie": "electronique / robotique",
+    "categorie": "electronique",
     "adresse_complete": "190 Avenue Celestin Coq, Zone industrielle Peynier Rousset 13106 ROUSSET",
     "lat": 43.473881,
     "lng": 5.599805,
@@ -81,7 +81,7 @@
   },
   {
     "nom": "INEO PROVENCE & COTE AZUR SNC",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "ZI Avon, 368 chemin de l'oratoire de Bouc 13120 GARDANNE",
     "lat": 43.44558,
     "lng": 5.453256,
@@ -89,7 +89,7 @@
   },
   {
     "nom": "AXIANS",
-    "categorie": "telecom / fibre",
+    "categorie": "informatique",
     "adresse_complete": "148 traverse de Lamartine 13001 MARSEILLE",
     "lat": 43.301697,
     "lng": 5.378691,
@@ -97,7 +97,7 @@
   },
   {
     "nom": "SARL électricité Brenguier",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "79 avenue de la tour 83490 LE MUY",
     "lat": 43.473434,
     "lng": 6.57012,
@@ -113,7 +113,7 @@
   },
   {
     "nom": "Groupe SNEF",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "ZI la feuillane, lot 74 13270 FOS-SUR-MER",
     "lat": 43.474596,
     "lng": 4.890877,
@@ -121,7 +121,7 @@
   },
   {
     "nom": "Orange France l'Ensoleillé",
-    "categorie": "telecom / fibre",
+    "categorie": "informatique",
     "adresse_complete": "305 Rue Maurice Aicardi-Lejard 13090 AIX EN PROVENCE",
     "lat": 43.515115,
     "lng": 5.427238,
@@ -129,7 +129,7 @@
   },
   {
     "nom": "ORANGE",
-    "categorie": "telecom / fibre",
+    "categorie": "informatique",
     "adresse_complete": "14 impasse des freres Pratesi, site aix bouffan 13090 AIX EN PROVENCE",
     "lat": 43.526491,
     "lng": 5.425538,
@@ -137,7 +137,7 @@
   },
   {
     "nom": "COQUILLAT ENTREPRISE SAS",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "5 rue des cigales 13640 LA ROQUE-D'ANTHERON",
     "lat": 43.719458,
     "lng": 5.303016,
@@ -145,7 +145,7 @@
   },
   {
     "nom": "SPIE Industrie & Tertiaire – division Industrie",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "510 rue René Descarte 13594 AIX-EN-PROVENCE CEDEX3",
     "lat": 43.493188,
     "lng": 5.34569,
@@ -153,7 +153,7 @@
   },
   {
     "nom": "FP SOLUTION FIBRE",
-    "categorie": "telecom / fibre",
+    "categorie": "informatique",
     "adresse_complete": "148 allée du Mont Ventoux 13300 SALON-DE-PROVENCE",
     "lat": 43.655519,
     "lng": 5.098499,
@@ -161,7 +161,7 @@
   },
   {
     "nom": "NT Fibre optique",
-    "categorie": "telecom / fibre",
+    "categorie": "informatique",
     "adresse_complete": "994 D Avenue du générald e Gaulle 13109 SIMIANE-COLLONGUE",
     "lat": 43.434263,
     "lng": 5.429535,
@@ -169,7 +169,7 @@
   },
   {
     "nom": "AVENIR ALARME",
-    "categorie": "securite / courant faible",
+    "categorie": "electronique",
     "adresse_complete": "35 chemin de Pierredon 13510 Éguilles",
     "lat": 43.553316,
     "lng": 5.364652,
@@ -177,7 +177,7 @@
   },
   {
     "nom": "SNEF Maintenance",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "ZA Jean Monnet Nord, 6 avenue de Bruxelles 83500 LA SEYNE-SUR-MER",
     "lat": 43.113027,
     "lng": 5.851436,
@@ -185,7 +185,7 @@
   },
   {
     "nom": "HARIBO",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "67 BD DU CAPITAINE GEZE 13014 MARSEILLE",
     "lat": 43.331575,
     "lng": 5.375962,
@@ -193,7 +193,7 @@
   },
   {
     "nom": "INEO PCA",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "165 rue Georges Claude, CS 20333 13799 AIX-EN-PROVENCE CEDEX3",
     "lat": 43.490915,
     "lng": 5.382438,
@@ -201,7 +201,7 @@
   },
   {
     "nom": "BLEU ELECTRIQUE/ CCEI",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "21 RUE HENRI ET ANTOINE MAURRAS, ZAC SAUMATY-SEON 13016 MARSEILLE",
     "lat": 43.354643,
     "lng": 5.327499,
@@ -209,7 +209,7 @@
   },
   {
     "nom": "INEO PROVENCE & COTE AZUR SNC",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "Centre travaux Fos sur mer, 75 route de guigonnet 13270 FOS-SUR-MER",
     "lat": 43.449626,
     "lng": 4.93472,
@@ -225,7 +225,7 @@
   },
   {
     "nom": "FAST TELECOM",
-    "categorie": "telecom / fibre",
+    "categorie": "informatique",
     "adresse_complete": "41 CHEMIN DE LA COMMANDERIE, BAT A1 13015 MARSEILLE",
     "lat": 43.340295,
     "lng": 5.36254,
@@ -241,7 +241,7 @@
   },
   {
     "nom": "THALES DMS FRANCE",
-    "categorie": "electronique / robotique",
+    "categorie": "electronique",
     "adresse_complete": "525 avenue du pic de Bretagne, CS 12023 13420 GEMENOS",
     "lat": 43.282036,
     "lng": 5.614795,
@@ -249,7 +249,7 @@
   },
   {
     "nom": "INEO NUCLEAIRE",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "6 RUE ALEXANDER FLEMING 69007 LYON",
     "lat": 45.726567,
     "lng": 4.823033,
@@ -257,7 +257,7 @@
   },
   {
     "nom": "INEO NUCLEAIRE",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "EQUANS, 5 impasse Georges Besse 13115 SAINT PAUL LEZ DURANCE",
     "lat": 43.692539,
     "lng": 5.733464,
@@ -265,7 +265,7 @@
   },
   {
     "nom": "Société Aubagnaise d'Électricité SAE",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "2545 chemin de Bassan 13390 AURIOL",
     "lat": 43.345584,
     "lng": 5.629145,
@@ -273,7 +273,7 @@
   },
   {
     "nom": "AUTOMATISME ELEC SARL",
-    "categorie": "ciel",
+    "categorie": "electricite",
     "adresse_complete": "505 AVENUE DE LA MAXIMINOISE 83400 SAINT MAXIMIN",
     "lat": 43.455533,
     "lng": 5.84423,
@@ -289,7 +289,7 @@
   },
   {
     "nom": "GC ALARME",
-    "categorie": "securite / courant faible",
+    "categorie": "electronique",
     "adresse_complete": "245 Chemin du chateau 13119 SAINT-SAVOURNIN",
     "lat": 43.409929,
     "lng": 5.530245,
@@ -305,7 +305,7 @@
   },
   {
     "nom": "ENTREPRISE DE TRAVAUX D'ELECTRICITE",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "154 ROUTE DE L’AMELAU 13580 LA FARE-LES-OLIVIERS",
     "lat": 43.552176,
     "lng": 5.21299,
@@ -313,7 +313,7 @@
   },
   {
     "nom": "GIRAUD MATHIS ELECTRICITE GENERALE",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "512 CHEMIN DU COLLET BLANC 13320 BOUC-BEL-AIR",
     "lat": 43.450788,
     "lng": 5.442244,
@@ -329,7 +329,7 @@
   },
   {
     "nom": "Anthony Reina Electricité",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "8 rue des Tanneries 83119 BRUE-AURIAC",
     "lat": 43.527353,
     "lng": 5.946534,
@@ -337,7 +337,7 @@
   },
   {
     "nom": "ELECTRICITE NAVALE INDUSTRIELLE E.N.I.",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "PORTE 4 FORME 9, PORT AUTONOME DE MARSEILLE 13016 MARSEILLE 16EME",
     "lat": 43.361217,
     "lng": 5.314736,
@@ -345,7 +345,7 @@
   },
   {
     "nom": "ENEDIS AIX",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "445 RUE ANDRE AMPERE 13080 AIX-EN-PROVENCE",
     "lat": 43.481425,
     "lng": 5.418875,
@@ -353,7 +353,7 @@
   },
   {
     "nom": "C.S.T. ELECTRICITE COORDINATION ET SUIVI DES TRAVAUX EN ELECTRICITE",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "415 AVENUE DES CHABAUDS 13320 BOUC-BEL-AIR",
     "lat": 43.433956,
     "lng": 5.396842,
@@ -369,7 +369,7 @@
   },
   {
     "nom": "HD Electricité",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "ZA La Gardonne, 13 Boulevard Ventadouiro 13300 SALON-DE-PROVENCE",
     "lat": 43.62735,
     "lng": 5.096571,
@@ -377,7 +377,7 @@
   },
   {
     "nom": "DALKIA VITROLLES",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "Site ST Microelectronics, 190 AVENUE CELESTIN COQ 13790 ROUSSET",
     "lat": 43.473881,
     "lng": 5.599805,
@@ -385,7 +385,7 @@
   },
   {
     "nom": "Panzani",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "136, route de la Valentine 13011 MARSEILLE",
     "lat": 43.28963,
     "lng": 5.468398,
@@ -401,7 +401,7 @@
   },
   {
     "nom": "AEG",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "702 route des vignerons 13112 LA DESTROUSSE",
     "lat": 43.38376,
     "lng": 5.602443,
@@ -409,7 +409,7 @@
   },
   {
     "nom": "ATEC ELECTRIQUE",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "251 AV DE LA DOULIA 13112 LA DESTROUSSE",
     "lat": 43.377481,
     "lng": 5.595334,
@@ -425,7 +425,7 @@
   },
   {
     "nom": "ERT TECHNOLOGIES",
-    "categorie": "ciel",
+    "categorie": "informatique",
     "adresse_complete": "16 RUE D ATHENES 13127 VITROLLES",
     "lat": 43.435032,
     "lng": 5.239897,
@@ -433,7 +433,7 @@
   },
   {
     "nom": "SARL ACB",
-    "categorie": "ciel",
+    "categorie": "autre",
     "adresse_complete": "20 RUE GEORGES CLAUDE 13290 LES MILLES",
     "lat": 43.491165,
     "lng": 5.380895,
@@ -441,7 +441,7 @@
   },
   {
     "nom": "MC TELECOM",
-    "categorie": "telecom / fibre",
+    "categorie": "informatique",
     "adresse_complete": "78 rue de rome 13006 Marseille 6e Arrondissement",
     "lat": 43.292256,
     "lng": 5.380085,
@@ -449,7 +449,7 @@
   },
   {
     "nom": "ELECTRICIENS DE PROVENCE",
-    "categorie": "ciel",
+    "categorie": "electricite",
     "adresse_complete": "12 avenue jean moulin 13100 AIX EN PROVENCE",
     "lat": 43.533349,
     "lng": 5.45641,
@@ -457,7 +457,7 @@
   },
   {
     "nom": "YESSS Electrique Rousset",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "705 Av. Georges Vacher 13790 ROUSSET",
     "lat": 43.466685,
     "lng": 5.612657,
@@ -465,7 +465,7 @@
   },
   {
     "nom": "HYES",
-    "categorie": "ciel",
+    "categorie": "autre",
     "adresse_complete": "1328 BOULEVARD DE LA LIBERATION 13730 SAINT-VICTORET",
     "lat": 43.415912,
     "lng": 5.268017,
@@ -473,7 +473,7 @@
   },
   {
     "nom": "MEHB.COM (CASH GSM)",
-    "categorie": "telecom / fibre",
+    "categorie": "informatique",
     "adresse_complete": "22 rue de republique 13001 MARSEILLE",
     "lat": 43.29793,
     "lng": 5.372985,
@@ -481,7 +481,7 @@
   },
   {
     "nom": "INNOVCOM",
-    "categorie": "telecom / fibre",
+    "categorie": "informatique",
     "adresse_complete": "67 Allée leon gambetta 13001 Marseille 1er Arrondissement",
     "lat": 43.299179,
     "lng": 5.384577,
@@ -489,7 +489,7 @@
   },
   {
     "nom": "RICHARDSON",
-    "categorie": "ciel",
+    "categorie": "informatique",
     "adresse_complete": "2 place Gantès 13002 Marseille 2e Arrondissement",
     "lat": 43.308972,
     "lng": 5.368749,
@@ -529,7 +529,7 @@
   },
   {
     "nom": "EHO Link",
-    "categorie": "ciel",
+    "categorie": "cybersecurite",
     "adresse_complete": "67 montée de Saint Menet, Batiment le Woodstock 13011 MARSEILLE",
     "lat": 43.292755,
     "lng": 5.495064,
@@ -537,7 +537,7 @@
   },
   {
     "nom": "BACTECH",
-    "categorie": "ciel",
+    "categorie": "cybersecurite",
     "adresse_complete": "255 av Galilée 13290 Aix en Provence 13290 AIX EN PROVENCE",
     "lat": 43.504703,
     "lng": 5.387207,
@@ -545,7 +545,7 @@
   },
   {
     "nom": "TELEVISIONS SERVICES",
-    "categorie": "telecom / fibre",
+    "categorie": "informatique",
     "adresse_complete": "Place du 4 septembre 84120 PERTUIS (84)",
     "lat": 43.694043,
     "lng": 5.501108,
@@ -593,7 +593,7 @@
   },
   {
     "nom": "DOMOTIK ELEC",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "52, chemin de la Maïre 13420 GEMENOS",
     "lat": 43.283206,
     "lng": 5.615827,
@@ -601,7 +601,7 @@
   },
   {
     "nom": "SYNELEC SAS",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "285 Avenue de Plan de Campagne 13170 LES PENNES MIRABEAU",
     "lat": 43.41145,
     "lng": 5.331167,
@@ -609,7 +609,7 @@
   },
   {
     "nom": "CSELEC",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "15 clos de la diote 13850 Gréasque",
     "lat": 43.42786,
     "lng": 5.538883,
@@ -617,7 +617,7 @@
   },
   {
     "nom": "LED Energy",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "7 rue de l'étoile 13140 MIRAMAS",
     "lat": 43.586659,
     "lng": 4.996039,
@@ -625,7 +625,7 @@
   },
   {
     "nom": "Naouy Andy",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "7 Chemin de la pleine 13120 GARDANNE",
     "lat": 43.2654,
     "lng": 5.27296,
@@ -633,7 +633,7 @@
   },
   {
     "nom": "Cabinet Louis Reynaud",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "2 Rue fougasse 13600 LA CIOTAT",
     "lat": 43.174525,
     "lng": 5.606489,
@@ -641,7 +641,7 @@
   },
   {
     "nom": "SASU TEAMOPTIQUE",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "18 chemin de mimet 13015 Marseille 15e Arrondissement",
     "lat": 43.371121,
     "lng": 5.356655,
@@ -649,7 +649,7 @@
   },
   {
     "nom": "SNEF",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "87 AVENUE AYGALADES 13005 MARSEILLE",
     "lat": 43.287924,
     "lng": 5.393026,
@@ -657,7 +657,7 @@
   },
   {
     "nom": "ELECTRICITE AIXOISE",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "109 ZI LES PRADEAUX 13850 Gréasque",
     "lat": 43.435582,
     "lng": 5.540512,
@@ -665,7 +665,7 @@
   },
   {
     "nom": "BEITECH SARL",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "645 Rue Mayor de Montricher 13290 AIX-EN-PROVENCE CEDEX",
     "lat": 43.480054,
     "lng": 5.381959,
@@ -673,7 +673,7 @@
   },
   {
     "nom": "ALIERS",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "146 RU DE L'OLIVER 13005 Marseille 5e Arrondissement",
     "lat": 43.29482,
     "lng": 5.39392,
@@ -681,7 +681,7 @@
   },
   {
     "nom": "GASTALDI ELEC ET FROID",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "3 lot hameau de Biver 13120 GARDANNE",
     "lat": 43.440237,
     "lng": 5.455945,
@@ -689,7 +689,7 @@
   },
   {
     "nom": "JB ELECTRICITÉ",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "15 Place Pol Lapeyrg 13005 Marseille 5e Arrondissement",
     "lat": 43.292968,
     "lng": 5.409653,
@@ -697,7 +697,7 @@
   },
   {
     "nom": "JCT ENTREPRISE",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "15 rue E. Vitria. ZI LA PALUN 13120 GARDANNE",
     "lat": 43.463156,
     "lng": 5.480702,
@@ -705,7 +705,7 @@
   },
   {
     "nom": "SARL J.D LEC",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "122 ZA LES PRADEAUX 13858 Gréasque",
     "lat": 43.435582,
     "lng": 5.540512,
@@ -713,7 +713,7 @@
   },
   {
     "nom": "IDME",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "10 TRAVERSE DE LA BASTIDONNE 13400 AUBAGNE",
     "lat": 43.287293,
     "lng": 5.523623,
@@ -721,7 +721,7 @@
   },
   {
     "nom": "BORI ELEC",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "15 AVENUE DE LA LIBERATION 13124 PEYPIN",
     "lat": 43.380919,
     "lng": 5.581172,
@@ -729,7 +729,7 @@
   },
   {
     "nom": "ac renov",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "43 COURS FORTIN 13120 GARDANNE",
     "lat": 43.453966,
     "lng": 5.469817,
@@ -737,7 +737,7 @@
   },
   {
     "nom": "S.G. ELECTRICITE",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "28, Résidence Victor Savine 13120 GARDANNE",
     "lat": 43.440541,
     "lng": 5.462738,
@@ -745,7 +745,7 @@
   },
   {
     "nom": "SAS MONTE ELEC",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "161 chemin du Garoutier, la providence 13600 LA CIOTAT",
     "lat": 43.203989,
     "lng": 5.622802,
@@ -753,7 +753,7 @@
   },
   {
     "nom": "SARL PAT ELEC",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "7 ZAC de la Burlière 13530 TRETS",
     "lat": 43.453096,
     "lng": 5.677271,
@@ -761,7 +761,7 @@
   },
   {
     "nom": "SAS EGHV",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "1651 chemin des rougiers 83670 FOX-AMPHOUX",
     "lat": 43.601214,
     "lng": 6.076418,
@@ -769,7 +769,7 @@
   },
   {
     "nom": "SASU FARI-ELEC",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "143 rue Felix Pyat 13003 Marseille 3e Arrondissement",
     "lat": 43.31771,
     "lng": 5.37447,
@@ -777,7 +777,7 @@
   },
   {
     "nom": "R-ELEC",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "17 Lot Le Parterre 13880 VELAUX",
     "lat": 43.523814,
     "lng": 5.256613,
@@ -785,7 +785,7 @@
   },
   {
     "nom": "ION BEAM SERVICES SA",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electronique",
     "adresse_complete": "26 impasse des Evariste GALLOIS 13790 ROUSSET",
     "lat": 43.465995,
     "lng": 5.609957,
@@ -793,7 +793,7 @@
   },
   {
     "nom": "UPERIO",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "RN 8150 avenue de Fontgrège 13420 GEMENOS",
     "lat": 43.277369,
     "lng": 5.615953,
@@ -801,7 +801,7 @@
   },
   {
     "nom": "SARL MATELEC SUD-EST",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "1095 chemin du Pont Rout 13090 AIX EN PROVENCE",
     "lat": 43.545084,
     "lng": 5.415988,
@@ -809,7 +809,7 @@
   },
   {
     "nom": "MIKAPLOMB-ELEC",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "326 Impasse du Clos Resty 83470 SAINT-MAXIMIN-LA-SAINTE-BAUME",
     "lat": 43.455962,
     "lng": 5.891382,
@@ -817,7 +817,7 @@
   },
   {
     "nom": "SAM'ELEC",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "16 Avenue de la Moutte 13220 Châteauneuf-les-Martigues",
     "lat": 43.390946,
     "lng": 5.146592,
@@ -825,7 +825,7 @@
   },
   {
     "nom": "KALISTECO",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "497 av des chasséens, ZI Avon 13120 GARDANNE",
     "lat": 43.44856,
     "lng": 5.454029,
@@ -833,7 +833,7 @@
   },
   {
     "nom": "SNEF POWER SERVICES",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "ZONE INDUSTRIELLE DU ROURABEAU, 5 IRENE & FREDERIC JOLIOT CURIE 13115 SAINT PAUL LEZ DURANCE",
     "lat": 43.689995,
     "lng": 5.723089,
@@ -841,7 +841,7 @@
   },
   {
     "nom": "SME",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "ZAC de l'Anjoly, 5 bis voie d'Angleterre 13127 VITROLLES",
     "lat": 43.425216,
     "lng": 5.260221,
@@ -849,7 +849,7 @@
   },
   {
     "nom": "AZ amenagement",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "18 allée du gymnase bat F03 13120 GARDANNE",
     "lat": 43.4577,
     "lng": 5.45825,
@@ -857,7 +857,7 @@
   },
   {
     "nom": "AVENIR ELEC",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "5 rue du Lavoir 13360 ROQUEVAIRE",
     "lat": 43.346806,
     "lng": 5.583852,
@@ -865,7 +865,7 @@
   },
   {
     "nom": "SAS POURRIERE",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "869 Ave des 5 ponts, ZA rote d'Aix 83470 SAINT-MAXIMIN-LA-SAINTE-BAUME",
     "lat": 43.456947,
     "lng": 5.839471,
@@ -873,7 +873,7 @@
   },
   {
     "nom": "OCHI TAREK Electricté",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "2 rue calmette et guerin 13080 AIX-EN-PROVENCE CEDEX",
     "lat": 43.52735,
     "lng": 5.433884,
@@ -881,7 +881,7 @@
   },
   {
     "nom": "EPMG",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "Les coteaux de Veline Bat 6 n58 13120 GARDANNE",
     "lat": 43.452249,
     "lng": 5.476356,
@@ -889,7 +889,7 @@
   },
   {
     "nom": "MLN",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "Quartier la Guerine, CD 60A 13480 Cabriès",
     "lat": 43.435378,
     "lng": 5.3445,
@@ -897,7 +897,7 @@
   },
   {
     "nom": "electricité",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "95 chemin des jardins 84210 PERNES-LES-FONTAINES",
     "lat": 43.999445,
     "lng": 5.054988,
@@ -905,7 +905,7 @@
   },
   {
     "nom": "SIEB",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "275 Avenue des Rigaou, ZAC le clos du Rocher 13830 Roquefort-la-Bédoule",
     "lat": 43.252249,
     "lng": 5.580178,
@@ -913,7 +913,7 @@
   },
   {
     "nom": "FAUCHé OUEST PROVENCE",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "5 allée de la Rouguiere, ZAC des feuillantines 13011 Marseille 11e Arrondissement",
     "lat": 43.297181,
     "lng": 5.456884,
@@ -921,7 +921,7 @@
   },
   {
     "nom": "Xavpowertech",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "67 route departementale 96 13710 FUVEAU",
     "lat": 43.463998,
     "lng": 5.545022,
@@ -929,7 +929,7 @@
   },
   {
     "nom": "KOOK",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "1330 rue jean rené guillibert gauthier de la lauzière 13290 AIX EN PROVENCE",
     "lat": 43.478817,
     "lng": 5.371065,
@@ -937,7 +937,7 @@
   },
   {
     "nom": "SMEBI",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "36 rue Benedit, bat A 13004 Marseille 4e Arrondissement",
     "lat": 43.307695,
     "lng": 5.39234,
@@ -945,7 +945,7 @@
   },
   {
     "nom": "NEOS TECHNOLOGIE",
-    "categorie": "electronique / robotique",
+    "categorie": "electronique",
     "adresse_complete": "41 avenue des chasséens, zone avon 13120 GARDANNE",
     "lat": 43.446365,
     "lng": 5.452576,
@@ -953,7 +953,7 @@
   },
   {
     "nom": "SI2E",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "ZI La Palun, 5 rue Emmanuel VITRIA 13120 GARDANNE",
     "lat": 43.465664,
     "lng": 5.480978,
@@ -961,7 +961,7 @@
   },
   {
     "nom": "ENERGETIQUE SANITAIRE",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "36A bd Guigou 13003 Marseille 3e Arrondissement",
     "lat": 43.314634,
     "lng": 5.391499,
@@ -969,7 +969,7 @@
   },
   {
     "nom": "ECLIP",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "D46A, 570 Mazargues 13120 GARDANNE",
     "lat": 43.465008,
     "lng": 5.469717,
@@ -985,7 +985,7 @@
   },
   {
     "nom": "FT MARINE dep SIMEC",
-    "categorie": "electronique / robotique",
+    "categorie": "electronique",
     "adresse_complete": "57 avenue de l'etoile 13710 FUVEAU",
     "lat": 43.445747,
     "lng": 5.557171,
@@ -993,7 +993,7 @@
   },
   {
     "nom": "EASYTECH",
-    "categorie": "electronique / robotique",
+    "categorie": "electronique",
     "adresse_complete": "645 rue Mayor de Montricher, Tech Indus Bat C 13290 AIX-EN-PROVENCE CEDEX",
     "lat": 43.480054,
     "lng": 5.381959,
@@ -1001,7 +1001,7 @@
   },
   {
     "nom": "ROUIS Wessen",
-    "categorie": "telecom / fibre",
+    "categorie": "informatique",
     "adresse_complete": "142 chemin de la bonde 13120 GARDANNE",
     "lat": 43.448859,
     "lng": 5.470307,
@@ -1009,7 +1009,7 @@
   },
   {
     "nom": "TSI Telecom",
-    "categorie": "telecom / fibre",
+    "categorie": "informatique",
     "adresse_complete": "467 chemin du littoral 13016 MARSEILLE",
     "lat": 43.355031,
     "lng": 5.329777,
@@ -1017,7 +1017,7 @@
   },
   {
     "nom": "S.S.B Telecom",
-    "categorie": "telecom / fibre",
+    "categorie": "informatique",
     "adresse_complete": "275 rue Lagremeuse 13100 AIX EN PROVENCE",
     "lat": 43.483556,
     "lng": 5.345335,
@@ -1025,7 +1025,7 @@
   },
   {
     "nom": "A.P.F.E",
-    "categorie": "telecom / fibre",
+    "categorie": "informatique",
     "adresse_complete": "115 passage de la Noria 13120 GARDANNE",
     "lat": 43.445693,
     "lng": 5.483777,
@@ -1033,7 +1033,7 @@
   },
   {
     "nom": "Entreprise Individuelle Chiali Souhil",
-    "categorie": "telecom / fibre",
+    "categorie": "informatique",
     "adresse_complete": "Résidence les lumières, 275 Chemin de la bonde 13120 GARDANNE",
     "lat": 43.449256,
     "lng": 5.470064,
@@ -1041,7 +1041,7 @@
   },
   {
     "nom": "MCV",
-    "categorie": "telecom / fibre",
+    "categorie": "informatique",
     "adresse_complete": "520B AV du Col de l'Ange 13420 GEMENOS",
     "lat": 43.278812,
     "lng": 5.6246,
@@ -1057,7 +1057,7 @@
   },
   {
     "nom": "R&F INVEST",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "40 avenue Lascours 13400 AUBAGNE",
     "lat": 43.316826,
     "lng": 5.582721,
@@ -1177,7 +1177,7 @@
   },
   {
     "nom": "AXYN ROBOTIQUE",
-    "categorie": "informatique",
+    "categorie": "electronique",
     "adresse_complete": "1480 Avenue d'Arménie 13120 GARDANNE",
     "lat": 43.450158,
     "lng": 5.448532,
@@ -1337,7 +1337,7 @@
   },
   {
     "nom": "SARL LABBE",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "6695 ALLEE DU COUCHANT, ZAC GRAND ANGLES 30133 LES ANGLES",
     "lat": 43.963086,
     "lng": 4.741705,
@@ -1345,7 +1345,7 @@
   },
   {
     "nom": "RV ELEC",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "34 RUE PAROISSE 13390 AURIOL",
     "lat": 43.370195,
     "lng": 5.633679,
@@ -1353,7 +1353,7 @@
   },
   {
     "nom": "Technicien fibre",
-    "categorie": "telecom / fibre",
+    "categorie": "informatique",
     "adresse_complete": "7 chemin de la plaine 13120 GARDANNE",
     "lat": 43.450382,
     "lng": 5.457047,
@@ -1361,7 +1361,7 @@
   },
   {
     "nom": "SONEPAR FRANCE DISTRIBUTION",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "90 rue Frédéric JOLIOT 13290 AIX EN PROVENCE",
     "lat": 43.488866,
     "lng": 5.37837,
@@ -1377,7 +1377,7 @@
   },
   {
     "nom": "CGE Distribution",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "90 rue Frédéric Joliot, ZI les milles 13290 AIX EN PROVENCE",
     "lat": 43.488866,
     "lng": 5.37837,
@@ -1385,7 +1385,7 @@
   },
   {
     "nom": "METAPROD",
-    "categorie": "audiovisuel / multimedia",
+    "categorie": "electronique",
     "adresse_complete": "117 rue Saint Jacques 13006 Marseille 6e Arrondissement",
     "lat": 43.287311,
     "lng": 5.374328,
@@ -1409,7 +1409,7 @@
   },
   {
     "nom": "MG RENOV HABITAT",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "157 rue des vignes 13780 CUGES-LES-PINS",
     "lat": 43.273132,
     "lng": 5.692639,
@@ -1417,7 +1417,7 @@
   },
   {
     "nom": "SNCF Réseau",
-    "categorie": "ciel",
+    "categorie": "informatique",
     "adresse_complete": "41, La Canebière 13001 MARSEILLE",
     "lat": 43.296409,
     "lng": 5.377321,
@@ -1425,7 +1425,7 @@
   },
   {
     "nom": "ETE RESEAUX",
-    "categorie": "telecom / fibre",
+    "categorie": "informatique",
     "adresse_complete": "240 avenue Olivier Perroy 13790 ROUSSET",
     "lat": 43.468606,
     "lng": 5.61029,
@@ -1433,7 +1433,7 @@
   },
   {
     "nom": "Asap Network",
-    "categorie": "telecom / fibre",
+    "categorie": "informatique",
     "adresse_complete": "157 avenue Gaston Imbert 13790 ROUSSET",
     "lat": 43.467829,
     "lng": 5.615495,
@@ -1441,7 +1441,7 @@
   },
   {
     "nom": "PMS PROVENCE",
-    "categorie": "securite / courant faible",
+    "categorie": "electronique",
     "adresse_complete": "AVENUE DU 19 MARS 1962 13210 SAINT-REMY-DE-PROVENCE",
     "lat": 43.793054,
     "lng": 4.831511,
@@ -1505,7 +1505,7 @@
   },
   {
     "nom": "SARL Agence Française de Sécurité",
-    "categorie": "securite / courant faible",
+    "categorie": "electronique",
     "adresse_complete": "17 rue Jaumé 13220 Châteauneuf-les-Martigues",
     "lat": 43.389546,
     "lng": 5.167607,
@@ -1513,7 +1513,7 @@
   },
   {
     "nom": "SNEF",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "69 bd de l'Europe 13127 VITROLLES",
     "lat": 43.423261,
     "lng": 5.255807,
@@ -1521,7 +1521,7 @@
   },
   {
     "nom": "TSI Telecom",
-    "categorie": "telecom / fibre",
+    "categorie": "informatique",
     "adresse_complete": "21 rue Cougit 13015 Marseille 15e Arrondissement",
     "lat": 43.321866,
     "lng": 5.368885,
@@ -1529,7 +1529,7 @@
   },
   {
     "nom": "PHONE SERVICE",
-    "categorie": "telecom / fibre",
+    "categorie": "informatique",
     "adresse_complete": "6 T ARCADES DES ABBAYES 13127 VITROLLES",
     "lat": 43.427254,
     "lng": 5.292703,
@@ -1537,7 +1537,7 @@
   },
   {
     "nom": "CIRCET",
-    "categorie": "telecom / fibre",
+    "categorie": "informatique",
     "adresse_complete": "1652 avenue Paul Jullien 13100 LE THOLONET",
     "lat": 43.509437,
     "lng": 5.493136,
@@ -1545,7 +1545,7 @@
   },
   {
     "nom": "SIXTEL",
-    "categorie": "telecom / fibre",
+    "categorie": "informatique",
     "adresse_complete": "103 zonz industrielle AVON 13120 GARDANNE",
     "lat": 43.446904,
     "lng": 5.453769,
@@ -1553,7 +1553,7 @@
   },
   {
     "nom": "SARL Net Process",
-    "categorie": "telecom / fibre",
+    "categorie": "informatique",
     "adresse_complete": "8 rue du Barquet 13004 Marseille 4e Arrondissement",
     "lat": 43.300032,
     "lng": 5.399535,
@@ -1561,7 +1561,7 @@
   },
   {
     "nom": "SIXTEL",
-    "categorie": "telecom / fibre",
+    "categorie": "informatique",
     "adresse_complete": "19 rue des daphnees 13120 GARDANNE",
     "lat": 43.43676,
     "lng": 5.464841,
@@ -1569,7 +1569,7 @@
   },
   {
     "nom": "Predictiv Pro SAS",
-    "categorie": "telecom / fibre",
+    "categorie": "informatique",
     "adresse_complete": "3 rue Paul Brutus 13015 MARSEILLE",
     "lat": 43.324017,
     "lng": 5.363258,
@@ -1577,7 +1577,7 @@
   },
   {
     "nom": "FREE RESEAU",
-    "categorie": "telecom / fibre",
+    "categorie": "informatique",
     "adresse_complete": "16 RUE DE LA VILLE L'EVEQUE 75008 PARIS",
     "lat": 48.871596,
     "lng": 2.320383,
@@ -1585,7 +1585,7 @@
   },
   {
     "nom": "Sarl GO GSM",
-    "categorie": "telecom / fibre",
+    "categorie": "informatique",
     "adresse_complete": "14 rue rouvière 13001 MARSEILLE",
     "lat": 43.294911,
     "lng": 5.379986,
@@ -1593,7 +1593,7 @@
   },
   {
     "nom": "GSM Business",
-    "categorie": "telecom / fibre",
+    "categorie": "informatique",
     "adresse_complete": "2 Rue armeny 13006 Marseille 6e Arrondissement",
     "lat": 43.291145,
     "lng": 5.38036,
@@ -1601,7 +1601,7 @@
   },
   {
     "nom": "TNT IP SOLUTIONS",
-    "categorie": "telecom / fibre",
+    "categorie": "informatique",
     "adresse_complete": "155 Rue de Lenche, ZI LES PALUDS 13400 AUBAGNE",
     "lat": 43.290427,
     "lng": 5.599576,
@@ -1609,7 +1609,7 @@
   },
   {
     "nom": "ASCO6TEM",
-    "categorie": "telecom / fibre",
+    "categorie": "informatique",
     "adresse_complete": "267 Chem. le Courredou, 267 IMPASSE DES FOUNSES 83570 CARCES",
     "lat": 43.47251,
     "lng": 6.177325,
@@ -1617,7 +1617,7 @@
   },
   {
     "nom": "SYNERGITECH",
-    "categorie": "telecom / fibre",
+    "categorie": "informatique",
     "adresse_complete": "ZI AVON Lot 8B, Chemin de l'oratoire de Bouc 13120 GARDANNE",
     "lat": 43.446277,
     "lng": 5.453789,
@@ -1625,7 +1625,7 @@
   },
   {
     "nom": "GRAND PORT MARITIME DE MARSEILLE",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "SR3E, 2 bd des bassins de radoub, bat St Casien 13002 marseille",
     "lat": 43.323261,
     "lng": 5.360246,
@@ -1633,7 +1633,7 @@
   },
   {
     "nom": "DOC.PHONE",
-    "categorie": "ciel",
+    "categorie": "informatique",
     "adresse_complete": "47 cours Forbin 13120 GARDANNE",
     "lat": 43.453938,
     "lng": 5.469741,
@@ -1641,7 +1641,7 @@
   },
   {
     "nom": "VARTEC",
-    "categorie": "autre",
+    "categorie": "informatique",
     "adresse_complete": "533 Av. des chasséens 13120 GARDANNE",
     "lat": 43.449862,
     "lng": 5.454888,
@@ -1668,7 +1668,7 @@
   },
   {
     "nom": "NEOWAVE",
-    "categorie": "electronique / robotique",
+    "categorie": "cybersecurite",
     "adresse_complete": "POLE D'ACTIVITES Y. MORANDAT 1480 AVENUE D’ARMENIE 13120 GARDANNE",
     "lat": 43.450158,
     "lng": 5.448532,
@@ -1695,7 +1695,7 @@
   },
   {
     "nom": "VIVRE MOBILE DUAL COM",
-    "categorie": "autre",
+    "categorie": "informatique",
     "adresse_complete": "162 AVENUE DE st ANTOINE 13015 MARSEILLE 15E ARRONDISSEMENT",
     "lat": 43.322075,
     "lng": 5.367608,
@@ -1704,7 +1704,7 @@
   },
   {
     "nom": "CONCEPT ECO CVC RES ARLEQUIN BAT. A2",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "9 rue hoche 13120 GARDANNE",
     "lat": 43.455411,
     "lng": 5.475219,
@@ -1722,7 +1722,7 @@
   },
   {
     "nom": "NES 13",
-    "categorie": "autre",
+    "categorie": "informatique",
     "adresse_complete": "57 avenue de Nice CCIAL LA PALUN 13120 GARDANNE",
     "lat": 43.463984,
     "lng": 5.484778,
@@ -1749,7 +1749,7 @@
   },
   {
     "nom": "EPS/SPE",
-    "categorie": "electronique / robotique",
+    "categorie": "electronique",
     "adresse_complete": "chemin de la muscatelle Bat G 13790 CHÂTEAUNEUF-LE-ROUGE",
     "lat": 43.482861,
     "lng": 5.547838,
@@ -1785,7 +1785,7 @@
   },
   {
     "nom": "ASSISTELEC",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "42 BOULEVARD DE LA PADOUANE Z.A. ARTIZANORD LOT NO 212 13015 MARSEILLE",
     "lat": 43.353322,
     "lng": 5.368921,
@@ -1794,7 +1794,7 @@
   },
   {
     "nom": "STCE PROVENCE",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "Les carrés du Cengle, Chem. de la Muscatelle Bât E 13790 CHÂTEAUNEUF-LE-ROUGE",
     "lat": 43.482861,
     "lng": 5.547838,
@@ -1803,7 +1803,7 @@
   },
   {
     "nom": "SprayingSystems Autojet France SprayingSystems Autojet France",
-    "categorie": "autre",
+    "categorie": "electricite",
     "adresse_complete": "45 av des chausséens 13120 GARDANNE",
     "lat": 43.449862,
     "lng": 5.454888,
@@ -1812,7 +1812,7 @@
   },
   {
     "nom": "GERAL",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "rue edouard branly ZI La Pélissière 01300 BELLEY",
     "lat": 43.353553,
     "lng": 3.220149,
@@ -1820,7 +1820,7 @@
   },
   {
     "nom": "CLIM EXPERT SUD",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "931 ROUTE DE ROUMOULES 04500 RIEZ",
     "lat": 43.819729,
     "lng": 6.106508,
@@ -1836,7 +1836,7 @@
   },
   {
     "nom": "AZUR TECH&ELEC SERVICES",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "306 RUE SAINT PIERRE 13005 MARSEILLE",
     "lat": 43.29153,
     "lng": 5.406043,
@@ -1852,7 +1852,7 @@
   },
   {
     "nom": "Domoture",
-    "categorie": "autre",
+    "categorie": "electricite",
     "adresse_complete": "Place petit blanc 13011 MARSEILLE",
     "lat": 43.283107,
     "lng": 5.454032,
@@ -1860,7 +1860,7 @@
   },
   {
     "nom": "SOLIVE",
-    "categorie": "autre",
+    "categorie": "electronique",
     "adresse_complete": "4 BOULEVARD GUEIDON 13013 MARSEILLE",
     "lat": 43.323834,
     "lng": 5.420884,
@@ -1884,7 +1884,7 @@
   },
   {
     "nom": "CITOPHONE",
-    "categorie": "securite / courant faible",
+    "categorie": "electronique",
     "adresse_complete": "CC GRAND LITTORAL ETAGE 1 - PORTE 3 AVENUE DE SAINT ANTOINE 13015 MARSEILLE",
     "lat": 43.365713,
     "lng": 5.356748,
@@ -1892,7 +1892,7 @@
   },
   {
     "nom": "CLIMENERGY",
-    "categorie": "autre",
+    "categorie": "electricite",
     "adresse_complete": "15 BOULEVARD DE LA LIMITE 13015 MARSEILLE",
     "lat": 43.373792,
     "lng": 5.367437,
@@ -1900,7 +1900,7 @@
   },
   {
     "nom": "INTRAMAR",
-    "categorie": "telecom / fibre",
+    "categorie": "informatique",
     "adresse_complete": "STS GPMM TERMINAL A MOUREPIANE Impasse Sanguinetti 13016 MARSEILLE",
     "lat": 43.354335,
     "lng": 5.331718,
@@ -1916,7 +1916,7 @@
   },
   {
     "nom": "DIGITALBUSINESS CARRES DE L ENFANT C",
-    "categorie": "autre",
+    "categorie": "informatique",
     "adresse_complete": "140 AVENUE DU DOUZE JUILLET 1998 13080 AIX-EN-PROVENCE",
     "lat": 43.479487,
     "lng": 5.395974,
@@ -1948,7 +1948,7 @@
   },
   {
     "nom": "LOCILEC BAT B DOM DE L ESCAPADE",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "13100 LE THOLONET",
     "lat": 43.517296,
     "lng": 5.507581,
@@ -1964,7 +1964,7 @@
   },
   {
     "nom": "SIMA MECA",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "AVENUE DE LA PLAINE ZI 13106 ROUSSET CEDEX",
     "lat": 48.666648,
     "lng": 2.402579,
@@ -1980,7 +1980,7 @@
   },
   {
     "nom": "Eiffage energie systèmes Méditerranée",
-    "categorie": "informatique",
+    "categorie": "electricite",
     "adresse_complete": "ZA du ROURABEAU 13115 SAINT-PAUL-LÈS-DURANCE",
     "lat": 43.691389,
     "lng": 5.725497,
@@ -1988,7 +1988,7 @@
   },
   {
     "nom": "BARTH'SECURE",
-    "categorie": "securite / courant faible",
+    "categorie": "electronique",
     "adresse_complete": "183 RUE DE LA FONTAINE 13119 SAINT-SAVOURNIN",
     "lat": 43.405531,
     "lng": 5.545502,
@@ -1996,7 +1996,7 @@
   },
   {
     "nom": "ALTEO",
-    "categorie": "informatique",
+    "categorie": "electricite",
     "adresse_complete": "ROUTE DE BIVER BP 62 13120 GARDANNE",
     "lat": 43.44406,
     "lng": 5.466554,
@@ -2004,7 +2004,7 @@
   },
   {
     "nom": "entente pour la foret méditerranéenne",
-    "categorie": "telecom / fibre",
+    "categorie": "informatique",
     "adresse_complete": "domaine de valabre RD7 13120 GARDANNE",
     "lat": 43.448766,
     "lng": 5.471531,
@@ -2036,7 +2036,7 @@
   },
   {
     "nom": "RTE GET Provence Alpes du Sud",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "AVENUE DES CHABAUDS 251 rue louis lepine 13120 BOUC-BEL-AIR",
     "lat": 43.42803,
     "lng": 5.394007,
@@ -2060,7 +2060,7 @@
   },
   {
     "nom": "ORION ENGINEERED CARBONS FRANCE SAS CD 21 A",
-    "categorie": "autre",
+    "categorie": "electricite",
     "adresse_complete": "Route departementale 21F L AUBETTE 13130 BERRE L'ETANG",
     "lat": 43.502952,
     "lng": 5.162069,
@@ -2068,7 +2068,7 @@
   },
   {
     "nom": "MAINTENANCE PRODUCTIONS INDUSTRIELLES",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "LOT D7 ZAC DE FONTVIEILLE 13190 ALLAUCH",
     "lat": 43.327125,
     "lng": 5.489447,
@@ -2084,7 +2084,7 @@
   },
   {
     "nom": "COMPAGNIE MERIDIONALE D'APPLICATIONS THERMIQUES CMT LES MILLES",
-    "categorie": "autre",
+    "categorie": "electricite",
     "adresse_complete": "135 RUE EMILIEN GAUTIER 13290 AIX-EN-PROVENCE",
     "lat": 43.48149,
     "lng": 5.390238,
@@ -2100,7 +2100,7 @@
   },
   {
     "nom": "LAFARGE CIMENTS",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "795 av des frères Lumière 13320 BOUC-BEL-AIR",
     "lat": 43.418306,
     "lng": 5.384736,
@@ -2116,7 +2116,7 @@
   },
   {
     "nom": "KALTEA Aubagne",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "ZI LES PALUDS 80 AVENUE DE LA FLEURIDE 13400 AUBAGNE",
     "lat": 43.282638,
     "lng": 5.6047,
@@ -2124,7 +2124,7 @@
   },
   {
     "nom": "CONSTRUCTEL ENERGIE",
-    "categorie": "telecom / fibre",
+    "categorie": "informatique",
     "adresse_complete": "chemin de la meunière 13480 CABRIÈS",
     "lat": 43.426915,
     "lng": 5.377344,
@@ -2140,7 +2140,7 @@
   },
   {
     "nom": "ATA ELECTRONICS",
-    "categorie": "electronique / robotique",
+    "categorie": "electronique",
     "adresse_complete": "ZAC Carreau de la Mine 13590 MEYREUIL",
     "lat": 43.471512,
     "lng": 5.493501,
@@ -2148,7 +2148,7 @@
   },
   {
     "nom": "COMPUTERLINE",
-    "categorie": "electronique / robotique",
+    "categorie": "informatique",
     "adresse_complete": "TECHNOPOLE DU MOULIN RP DU CANET 13590 MEYREUIL",
     "lat": 43.49199,
     "lng": 5.525816,
@@ -2156,7 +2156,7 @@
   },
   {
     "nom": "EURL EDA MEYREUIL",
-    "categorie": "electricite / electrotechnique",
+    "categorie": "electricite",
     "adresse_complete": "Route de Trets - Site Sauvaire 13590 MEYREUIL",
     "lat": 43.467663,
     "lng": 5.498763,
@@ -2180,7 +2180,7 @@
   },
   {
     "nom": "MAGELLAN AEROSPACE PROVENCE",
-    "categorie": "autre",
+    "categorie": "electricite",
     "adresse_complete": "ZAC DES FLORIDES BD JEAN LOU CHRETIEN 13700 MARIGNANE",
     "lat": 43.404144,
     "lng": 5.204725,
@@ -2212,7 +2212,7 @@
   },
   {
     "nom": "RISK SECURITE",
-    "categorie": "securite / courant faible",
+    "categorie": "electronique",
     "adresse_complete": "102 AVENUE DES CHAMPS ELYSEES 75008 PARIS",
     "lat": 48.871834,
     "lng": 2.302297,

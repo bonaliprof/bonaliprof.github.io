@@ -298,41 +298,25 @@
   <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
 
   <script>
+    // Les couleurs suivent le domaine (jamais l'ordre) : palette vérifiée pour les daltoniens.
     const couleurs = {
-      "informatique": "#007bff",
-      "electricite / electrotechnique": "#ff8c00",
-      "electricite": "#ff8c00",
-      "ciel": "#ff8c00",
-      "telecom / fibre": "#e91e63",
-      "electronique / robotique": "#9c27b0",
-      "securite / courant faible": "#4caf50",
-      "audiovisuel / multimedia": "#795548",
+      "cybersecurite": "#ec4647",
+      "informatique": "#257de0",
+      "electronique": "#00b894",
+      "electricite": "#f2a600",
       "autre": "#9e9e9e"
     };
 
     const labels = {
-      "informatique": "Informatique",
-      "electricite / electrotechnique": "Électricité / électrotechnique",
+      "cybersecurite": "Cybersécurité",
+      "informatique": "Informatique et réseaux",
+      "electronique": "Électronique",
       "electricite": "Électricité",
-      "ciel": "CIEL / polyvalent",
-      "telecom / fibre": "Télécom / fibre",
-      "electronique / robotique": "Électronique / robotique",
-      "securite / courant faible": "Sécurité / courant faible",
-      "audiovisuel / multimedia": "Audiovisuel / multimédia",
       "autre": "Autre"
     };
 
-    const ordreCategories = [
-      "informatique",
-      "electricite / electrotechnique",
-      "electricite",
-      "ciel",
-      "telecom / fibre",
-      "electronique / robotique",
-      "securite / courant faible",
-      "audiovisuel / multimedia",
-      "autre"
-    ];
+    // Ordre de la légende : C-I-E comme CIEL, puis électricité.
+    const ordreCategories = ["cybersecurite", "informatique", "electronique", "electricite", "autre"];
 
     const state = {
       markers: [],
@@ -563,6 +547,7 @@
           const searchText = normalize([
             stage.nom,
             stage.categorie,
+            labels[stage.categorie],
             stage.adresse_complete,
             info.nom,
             info.activite_metier,
