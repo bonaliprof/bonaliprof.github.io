@@ -1272,14 +1272,6 @@
     "lieu_stage_2025_2026": false
   },
   {
-    "nom": "MAIVA - Boucherie LE PALAIS PROVENCAL",
-    "categorie": "informatique",
-    "adresse_complete": "27 RUE DU VALLAT 13790 Châteauneuf-le-Rouge",
-    "lat": 43.48905,
-    "lng": 5.567387,
-    "lieu_stage_2025_2026": false
-  },
-  {
     "nom": "NERESYS",
     "categorie": "informatique",
     "adresse_complete": "Quartier le payannet, 1100 chemin de Chabanu 13120 GARDANNE",
@@ -1469,14 +1461,6 @@
     "adresse_complete": "1 AVENUE BOISBAUDRAN 13015 Marseille 15e Arrondissement",
     "lat": 43.341447,
     "lng": 5.36825,
-    "lieu_stage_2025_2026": false
-  },
-  {
-    "nom": "B2C TRAVEL EVENTS",
-    "categorie": "informatique",
-    "adresse_complete": "240 ROUTE BLANCHE 13120 GARDANNE",
-    "lat": 43.449308,
-    "lng": 5.47279,
     "lieu_stage_2025_2026": false
   },
   {
@@ -1782,15 +1766,6 @@
     "coordonnees_reutilisees": true
   },
   {
-    "nom": "PHOENIX LOGISTIC CENTRE D'AFFAIRE AMONBURO",
-    "categorie": "autre",
-    "adresse_complete": "98 BOULEVARD DE L'EUROPE 13127 VITROLLES",
-    "lat": 43.423261,
-    "lng": 5.255807,
-    "lieu_stage_2025_2026": true,
-    "coordonnees_reutilisees": true
-  },
-  {
     "nom": "FAST MOBILE",
     "categorie": "informatique",
     "adresse_complete": "1 RUE DE ROME 13001 MARSEILLE",
@@ -1956,14 +1931,6 @@
     "lieu_stage_2025_2026": true
   },
   {
-    "nom": "AIX SERVICES MENAGERS - A.S.M.",
-    "categorie": "autre",
-    "adresse_complete": "11 rue blaise cendrars ENCAGNANE 13100 AIX-EN-PROVENCE",
-    "lat": 43.520483,
-    "lng": 5.433033,
-    "lieu_stage_2025_2026": true
-  },
-  {
     "nom": "CENTRE COMMUNAL D'ACTION SOCIALE LE LIGOURES",
     "categorie": "autre",
     "adresse_complete": "PLACE ROMEE DE VILLENEUVE 13100 AIX-EN-PROVENCE",
@@ -2116,14 +2083,6 @@
     "lieu_stage_2025_2026": true
   },
   {
-    "nom": "SERENITY IMMO",
-    "categorie": "autre",
-    "adresse_complete": "143 AVENUE DU 8 MAI 1945 13240 SEPTEMES-LES-VALLONS",
-    "lat": 43.397442,
-    "lng": 5.365153,
-    "lieu_stage_2025_2026": true
-  },
-  {
     "nom": "COMPAGNIE MERIDIONALE D'APPLICATIONS THERMIQUES CMT LES MILLES",
     "categorie": "autre",
     "adresse_complete": "135 RUE EMILIEN GAUTIER 13290 AIX-EN-PROVENCE",
@@ -2161,14 +2120,6 @@
     "adresse_complete": "ZI LES PALUDS 80 AVENUE DE LA FLEURIDE 13400 AUBAGNE",
     "lat": 43.282638,
     "lng": 5.6047,
-    "lieu_stage_2025_2026": true
-  },
-  {
-    "nom": "Leroy Merlin Aubagne",
-    "categorie": "autre",
-    "adresse_complete": "avenue de la baumone ZAC PASTRE 2 13400 AUBAGNE",
-    "lat": 43.295524,
-    "lng": 5.595569,
     "lieu_stage_2025_2026": true
   },
   {
@@ -2244,14 +2195,6 @@
     "lieu_stage_2025_2026": true
   },
   {
-    "nom": "SARL TAHA stataion service Payanet Petit",
-    "categorie": "autre",
-    "adresse_complete": "chemin d'Aix CD6 18120 GARDANNE",
-    "lat": 43.472041,
-    "lng": 5.465601,
-    "lieu_stage_2025_2026": true
-  },
-  {
     "nom": "MC HIGH TECH LA CHAF ACHAT VENTE 26",
     "categorie": "autre",
     "adresse_complete": "82 avenue jean jaures 26200 MONTELIMAR",
@@ -2281,14 +2224,6 @@
     "adresse_complete": "Route d'Aix 83470 SAINT-MAXIMIN-LA-SAINTE-BAUME (+ 594)06 94 78",
     "lat": 43.456879,
     "lng": 5.846886,
-    "lieu_stage_2025_2026": true
-  },
-  {
-    "nom": "MOUZAIA Transport",
-    "categorie": "autre",
-    "adresse_complete": "27 Avenue du Général Gaule 94500 CHAMPIGNY-SUR-MARNE",
-    "lat": 48.820989,
-    "lng": 2.48706,
     "lieu_stage_2025_2026": true
   }
 ]
